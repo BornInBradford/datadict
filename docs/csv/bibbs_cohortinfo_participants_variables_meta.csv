@@ -1,0 +1,8 @@
+variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
+BiBBS_CohortInfo.participants.BiBBSPersonID,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,BiBBSPersonID,Unique participant identifier,text,,administration,10224,10224
+BiBBS_CohortInfo.participants.ParticipantType,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,ParticipantType,Role of participant in cohort family structure,text,,administration,10224,10224
+BiBBS_CohortInfo.participants.Sex,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,Sex,Participant's sex,categorical,[0 Male] [1 Female],gender,9794,9794
+BiBBS_CohortInfo.participants.DateOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,DateOfBirth,Participant date of birth (restricted),date,,age,10223,10223
+BiBBS_CohortInfo.participants.MonthOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,MonthOfBirth,Participant month of birth,integer,,age,10223,10223
+BiBBS_CohortInfo.participants.YearOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,YearOfBirth,Participant year of birth,integer,,age,10223,10223
+BiBBS_CohortInfo.participants.ParticipantStatus,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,ParticipantStatus,Participation status,categorical,[0 Deceased/withdrawn] [1 Active],administration,10224,10224

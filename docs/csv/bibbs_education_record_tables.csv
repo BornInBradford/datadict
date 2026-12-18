@@ -1,0 +1,8 @@
+table_id,project_name,table_name,display_name,cohort_membership,entity_type,data_subjects,data_respondents,n_variables,n_rows,n_entities,last_updated
+BiBBS_Education_Record.contextual,BiBBS_Education_Record,contextual,Local Authority Education Record Contextual Data 2021-2026,bibbs,participant,,,19,12988,3055,2026-12-09 18:38:56.914701
+BiBBS_Education_Record.attendance,BiBBS_Education_Record,attendance,Attendance records,bibbs,participant,,,11,105020,2600,2026-12-09 18:38:11.129175
+BiBBS_Education_Record.exclusion,BiBBS_Education_Record,exclusion,Exclusion records,bibbs,participant,,,12,64,22,2026-11-12 12:37:18.313568
+BiBBS_Education_Record.education_school_level_dfe_ofsted_2022,BiBBS_Education_Record,education_school_level_dfe_ofsted_2022,Additional School Level DfE and OFSTED Data 2022,bibbs,school,,,29,517,436,2026-11-12 11:44:22.095966
+BiBBS_Education_Record.education_school_level_dfe_2026,BiBBS_Education_Record,education_school_level_dfe_2026,Additional School Level DfE Data 2026,bibbs,school,,,16,210,210,2026-11-16 12:38:24.106073
+BiBBS_Education_Record.attainment_eyfsp,BiBBS_Education_Record,attainment_eyfsp,Early Years Foundation Stage Profile,bibbs,participant,,,23,2256,2256,2026-12-09 18:37:06.613321
+BiBBS_Education_Record.attainment_phonics,BiBBS_Education_Record,attainment_phonics,Year 1 Phonics Assessment,bibbs,participant,,,19,1967,1967,2026-12-09 18:37:38.497026

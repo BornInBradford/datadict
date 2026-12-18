@@ -1,0 +1,38 @@
+variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
+BiB4All_Dental.flouride_varnish.BiB4AllPersonID,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,BiB4AllPersonID,BiB4All Person Identifier,text,,administration,3734,3584
+BiB4All_Dental.flouride_varnish.date_in_programme,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,date_in_programme,Date in the programme,date,,administration,3734,3584
+BiB4All_Dental.flouride_varnish.agem_programme,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,agem_programme,Age calculated in months,integer,,age,3734,3584
+BiB4All_Dental.flouride_varnish.optout_flag,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,optout_flag,Opt out flag,categorical,[0 No] [1 Yes],administration,3734,3584
+BiB4All_Dental.flouride_varnish.optout_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,optout_date,Opt out date,date,,administration,61,60
+BiB4All_Dental.flouride_varnish.no_applications,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,no_applications,Number of successful applications for flouride varnish,integer,,administration,3292,3207
+BiB4All_Dental.flouride_varnish.failed_application_unwell,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_unwell,Failed application unwell flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.failed_application_unwilling,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_unwilling,Failed application unwilling flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.failed_application_absent,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_absent,Failed application absent flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.failed_application_sore_mouth,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_sore_mouth,Failed application sore mouth flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.failed_application_left_school,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_left_school,Failed application left school flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.failed_application_other,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,failed_application_other,Failed application other flag,integer,,administration,1295,1281
+BiB4All_Dental.flouride_varnish.a1_school_code,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a1_school_code,First application school code,text,,administration,3262,3178
+BiB4All_Dental.flouride_varnish.a1_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a1_date,First application date,date,,administration,3292,3207
+BiB4All_Dental.flouride_varnish.a1_agem,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a1_agem,First applicated age in months,integer,,age,3292,3207
+BiB4All_Dental.flouride_varnish.a1_referral_reason,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a1_referral_reason,First application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,3292,3207
+BiB4All_Dental.flouride_varnish.a1_outcome,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a1_outcome,First application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,3292,3207
+BiB4All_Dental.flouride_varnish.a2_school_code,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a2_school_code,Second application school code,text,,administration,2254,2235
+BiB4All_Dental.flouride_varnish.a2_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a2_date,Second application date,date,,administration,2286,2266
+BiB4All_Dental.flouride_varnish.a2_agem,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a2_agem,Second application age in months,integer,,age,2286,2266
+BiB4All_Dental.flouride_varnish.a2_referral_reason,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a2_referral_reason,Second application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,2286,2266
+BiB4All_Dental.flouride_varnish.a2_outcome,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a2_outcome,Second application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,2286,2266
+BiB4All_Dental.flouride_varnish.a3_school_code,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a3_school_code,Third application school code,text,,administration,1254,1250
+BiB4All_Dental.flouride_varnish.a3_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a3_date,Third application date,date,,administration,1268,1264
+BiB4All_Dental.flouride_varnish.a3_agem,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a3_agem,Third application age in months,integer,,age,1268,1264
+BiB4All_Dental.flouride_varnish.a3_referral_reason,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a3_referral_reason,Third application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,1268,1264
+BiB4All_Dental.flouride_varnish.a3_outcome,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a3_outcome,Third application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,1268,1264
+BiB4All_Dental.flouride_varnish.a4_school_code,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a4_school_code,Fourth application school code,text,,administration,917,917
+BiB4All_Dental.flouride_varnish.a4_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a4_date,Fourth application date,date,,administration,938,938
+BiB4All_Dental.flouride_varnish.a4_agem,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a4_agem,Fourth application age in months,integer,,age,938,938
+BiB4All_Dental.flouride_varnish.a4_referral_reason,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a4_referral_reason,Fourth application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,938,938
+BiB4All_Dental.flouride_varnish.a4_outcome,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a4_outcome,Fourth application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,938,938
+BiB4All_Dental.flouride_varnish.a5_school_code,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a5_school_code,Fifth application school code,text,,administration,5,5
+BiB4All_Dental.flouride_varnish.a5_date,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a5_date,Fifth application date,date,,administration,5,5
+BiB4All_Dental.flouride_varnish.a5_agem,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a5_agem,Fifth application age in months,integer,,age,5,5
+BiB4All_Dental.flouride_varnish.a5_referral_reason,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a5_referral_reason,Fifth application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,5,5
+BiB4All_Dental.flouride_varnish.a5_outcome,BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,a5_outcome,Fifth application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,5,5

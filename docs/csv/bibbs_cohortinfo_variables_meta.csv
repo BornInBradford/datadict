@@ -1,74 +1,91 @@
 variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
-BiBBS_CohortInfo.recruitment.pseudo_patient_id,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,pseudo_patient_id,Pseudo patient ID to replace hospital number,integer,,,24918,20887
-BiBBS_CohortInfo.recruitment.pseudo_pregnancy_number,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,pseudo_pregnancy_number,Patient pregnancy number ordered by booking date,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.medway_booking,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_booking,Date of booking in maternity EPR,date,,,24918,20887
-BiBBS_CohortInfo.recruitment.medway_booking_y,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_booking_y,Year of booking in maternity EPR,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.medway_booking_m,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_booking_m,Month of booking in maternity EPR,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.medway_edd,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_edd,Expected date of delivery in maternity EPR,date,,,24918,20887
-BiBBS_CohortInfo.recruitment.medway_edd_y,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_edd_y,Expected year of delivery in maternity EPR,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.medway_edd_m,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,medway_edd_m,Expected month of delivery in maternity EPR,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.BiBBSRecruitmentID,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,BiBBSRecruitmentID,BiBBS recruitment record ID,integer,,administration,5328,4516
-BiBBS_CohortInfo.recruitment.BiBBSPersonID,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,BiBBSPersonID,BiBBS PersonID,text,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.BiBBSPregnancyID,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,BiBBSPregnancyID,BiBBS PregnancyID,text,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.eligible,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,eligible,Pregnancy eligible for BiBBS,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_eligible,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_eligible,Pregnancy not eligible for BiBBS,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_eligible_area,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_eligible_area,Pregnancy not eligible for BiBBS: postcode out of area,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_eligible_other,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_eligible_other,Pregnancy not eligible for BiBBS: other reason,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_yet_recruited,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_yet_recruited,Pregnancy eligible but not yet recruited at datafreeze,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_recruited,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_recruited,Pregnancy not recruited,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_recruited_not_informed,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_recruited_not_informed,Pregnancy not recruited: not informed about BiBBS,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_recruited_informed,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_recruited_informed,Pregnancy not recruited: informed about BiBBS,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.not_recruited_declined,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,not_recruited_declined,Pregnancy not recruited: declined participation,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.recruited,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,recruited,Pregnancy recruited to BiBBS,integer,,administration,24918,20887
-BiBBS_CohortInfo.recruitment.has_survey,BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,has_survey,Survey record exists for this pregnancy,integer,,administration,24918,20887
-BiBBS_CohortInfo.pregnancy.BiBBSPersonID,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,BiBBSPersonID,BiBBS PersonID,text,,,2626,2425
-BiBBS_CohortInfo.pregnancy.BiBBSPregNumber,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,BiBBSPregNumber,BiBBS mother within-cohort pregnancy number,integer,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.BiBBSPregnancyID,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,BiBBSPregnancyID,BiBBS PregnancyID,text,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.BiBBSPartnerID,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,BiBBSPartnerID,BiBBS partner ID,text,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_booking,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_booking,Date of booking in maternity EPR,date,,,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_booking_y,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_booking_y,Year of booking in maternity EPR,integer,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_booking_m,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_booking_m,Month of booking in maternity EPR,integer,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_edd,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_edd,Expected date of delivery in maternity EPR,date,,,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_edd_y,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_edd_y,Expected year of delivery in maternity EPR,integer,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.medway_edd_m,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,medway_edd_m,Expected month of delivery in maternity EPR,integer,,administration,2626,2425
-BiBBS_CohortInfo.pregnancy.recruitment_date,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,recruitment_date,Date of pregnancy recruitment,date,,,2624,2423
-BiBBS_CohortInfo.pregnancy.recruitment_year,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,recruitment_year,Year of pregnancy recruitment,integer,,administration,2624,2423
-BiBBS_CohortInfo.pregnancy.recruitment_month,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,recruitment_month,Month of pregnancy recruitment,integer,,administration,2624,2423
-BiBBS_CohortInfo.pregnancy.m_recruitment_age,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,m_recruitment_age,Mother age in years at pregnancy recruitment,integer,,age,2624,2423
-BiBBS_CohortInfo.pregnancy.p_recruitment_age,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,p_recruitment_age,Partner age in years at pregnancy recruitment,integer,,age,271,264
-BiBBS_CohortInfo.pregnancy.has_survey,BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,has_survey,Survey record exists for this pregnancy,integer,,administration,2626,2425
-BiBBS_CohortInfo.mother.BiBBSPersonID,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,BiBBSPersonID,,text,,,2425,2425
-BiBBS_CohortInfo.mother.date_of_birth,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,date_of_birth,Mother date of birth,date,,,2425,2425
-BiBBS_CohortInfo.mother.m_birth_year,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,m_birth_year,Mother year of birth,integer,,administration,2425,2425
-BiBBS_CohortInfo.mother.m_birth_month,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,m_birth_month,Mother month of birth,integer,,administration,2425,2425
-BiBBS_CohortInfo.mother.gender,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,gender,Mother gender,categorical,[1 Female],gender,2425,2425
-BiBBS_CohortInfo.mother.recruitment_date,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,recruitment_date,Date of index pregnancy recruitment,date,,,2425,2425
-BiBBS_CohortInfo.mother.m_recruitment_year,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,m_recruitment_year,Mother year of index pregnancy recruitment,integer,,administration,2425,2425
-BiBBS_CohortInfo.mother.m_recruitment_month,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,m_recruitment_month,Mother month of index pregnancy recruitment,integer,,administration,2425,2425
-BiBBS_CohortInfo.mother.m_age_at_recruitment,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,m_age_at_recruitment,Mother age at index pregnancy recruitment,integer,,age,2425,2425
-BiBBS_CohortInfo.mother.n_pregnancies,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,n_pregnancies,Number of pregnancies in this cohort,integer,,administration,2425,2425
-BiBBS_CohortInfo.mother.n_children,BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,n_children,Number of children in this cohort,integer,,administration,2425,2425
-BiBBS_CohortInfo.child.BiBBSPersonID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPersonID,,text,,,2510,2510
-BiBBS_CohortInfo.child.BiBBSPregNumber,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPregNumber,BiBBS mother within-cohort pregnancy number,integer,,administration,2510,2510
-BiBBS_CohortInfo.child.BiBBSPregnancyID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPregnancyID,BiBBS Pregnancy ID,text,,administration,2510,2510
-BiBBS_CohortInfo.child.birth_order,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,birth_order,Child birth order (multiple births),integer,,childbirth,2510,2510
-BiBBS_CohortInfo.child.date_of_birth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,date_of_birth,Child date of birth,date,,,2510,2510
-BiBBS_CohortInfo.child.birth_year,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,birth_year,Child year of birth,integer,,administration,2510,2510
-BiBBS_CohortInfo.child.birth_month,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,birth_month,Child month of birth,integer,,administration,2510,2510
-BiBBS_CohortInfo.child.gender,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,gender,Child gender,categorical,[1 Female] [2 Male],gender,2510,2510
-BiBBS_CohortInfo.child.BiBBSMotherID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSMotherID,BiBBSPersonID of mother,text,,administration,2510,2510
-BiBBS_CohortInfo.child.mother_date_of_birth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,mother_date_of_birth,Mother date of birth,date,,,2510,2510
-BiBBS_CohortInfo.child.mother_age_at_birth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,mother_age_at_birth,Age of mother at child's birth,integer,,age,2510,2510
-BiBBS_CohortInfo.child.BiBBSPartnerID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPartnerID,BiBBSPersonID of partner,text,,administration,2510,2510
-BiBBS_CohortInfo.child.partner_date_of_birth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,partner_date_of_birth,Partner date of birth,date,,,268,268
-BiBBS_CohortInfo.child.partner_age_at_birth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,partner_age_at_birth,Age of partner at child's birth,integer,,age,268,268
-BiBBS_CohortInfo.partner.BiBBSPersonID,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,BiBBSPersonID,,text,,,264,264
-BiBBS_CohortInfo.partner.date_of_birth,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,date_of_birth,Partner date of birth,date,,,264,264
-BiBBS_CohortInfo.partner.p_birth_year,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,p_birth_year,Partner year of birth,integer,,administration,264,264
-BiBBS_CohortInfo.partner.p_birth_month,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,p_birth_month,Partner month of birth,integer,,administration,264,264
-BiBBS_CohortInfo.partner.gender,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,gender,Partner gender,categorical,[1 Male] [2 Female],gender,264,264
-BiBBS_CohortInfo.partner.recruitment_date,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,recruitment_date,Date of index pregnancy recruitment,date,,,264,264
-BiBBS_CohortInfo.partner.p_recruitment_year,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,p_recruitment_year,Partner year of index pregnancy recruitment,integer,,administration,264,264
-BiBBS_CohortInfo.partner.p_recruitment_month,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,p_recruitment_month,Partner month of index pregnancy recruitment,integer,,administration,264,264
-BiBBS_CohortInfo.partner.p_age_at_recruitment,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,p_age_at_recruitment,Partner age at index pregnancy recruitment,integer,,age,264,264
-BiBBS_CohortInfo.partner.n_pregnancies,BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,n_pregnancies,Number of pregnancies in this cohort,integer,,administration,264,264
+BiBBS_CohortInfo.child.BiBBSPregnancyID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPregnancyID,BiBBS pregnancy ID,text,,administration,5295,5236
+BiBBS_CohortInfo.child.BiBBSPregNumber,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPregNumber,Pregnancy number within BiBBS; retrospective mothers ordered by DOB,integer,,administration,5295,5236
+BiBBS_CohortInfo.child.NumRegistrableBirths,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,NumRegistrableBirths,Number of registrable births in the pregnancy,integer,,pregnancy,5295,5236
+BiBBS_CohortInfo.child.BiBBSChildID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSChildID,Child's BiBBS person ID,text,,administration,5295,5236
+BiBBS_CohortInfo.child.BiBBSMotherID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSMotherID,Mother's BiBBS person ID,text,,administration,5295,5236
+BiBBS_CohortInfo.child.BiBBSPartnerID,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBSPartnerID,Partner's BiBBS person ID,text,,administration,5295,5236
+BiBBS_CohortInfo.child.ChildSex,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,ChildSex,Child's gender,categorical,[0 Male] [1 Female],gender,5288,5229
+BiBBS_CohortInfo.child.ChildDateOfBirth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,ChildDateOfBirth,Child's date of birth,date,,age,5295,5236
+BiBBS_CohortInfo.child.ChildMonthOfBirth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,ChildMonthOfBirth,Child's month of birth,integer,,age,5295,5236
+BiBBS_CohortInfo.child.ChildYearOfBirth,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,ChildYearOfBirth,Child's year of birth,integer,,age,5295,5236
+BiBBS_CohortInfo.child.MotherAgeRecruitedYears,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,5294,5235
+BiBBS_CohortInfo.child.MotherAgeAtDeliveryYears,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,MotherAgeAtDeliveryYears,Mother's age at child's birth (completed years),integer,,,5294,5235
+BiBBS_CohortInfo.child.PartnerAgeAtDeliveryYears,BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,PartnerAgeAtDeliveryYears,Partner's age at child's birth (completed years),integer,,age,415,411
+BiBBS_CohortInfo.crm_participants.BiBBSPregnancyID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,BiBBSPregnancyID,BiBBS pregnancy ID,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.NumRegistrableBirths,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,NumRegistrableBirths,Number of registrable births in the pregnancy,integer,,pregnancy,5727,5668
+BiBBS_CohortInfo.crm_participants.BiBBSMotherID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,BiBBSMotherID,Mother's BiBBS person ID,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.MotherPersonID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherPersonID,CRM mother identifier,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.MotherNHSNumber,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherNHSNumber,Mother's NHS number,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.RecruitmentDate,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,RecruitmentDate,Date of recruitment,date,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.RecruitmentMonth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,RecruitmentMonth,Month of recruitment,integer,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.RecruitmentYear,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,RecruitmentYear,Year of recruitment,integer,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.MotherAgeRecruitedYears,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,5726,5667
+BiBBS_CohortInfo.crm_participants.MotherAgeAtDeliveryMonths,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherAgeAtDeliveryMonths,Mother's age at child's birth (completed months),integer,,age,5294,5235
+BiBBS_CohortInfo.crm_participants.MotherAgeAtDeliveryYears,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherAgeAtDeliveryYears,Mother's age at child's birth (completed years),integer,,age,5294,5235
+BiBBS_CohortInfo.crm_participants.MotherDateOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherDateOfBirth,Mother's date of birth,date,,administration,5726,5667
+BiBBS_CohortInfo.crm_participants.MotherDateOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherDateOfDeath,Mother's date of death,date,,administration,13,13
+BiBBS_CohortInfo.crm_participants.MotherDateOfWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherDateOfWithdrawal,Mother's date of withdrawal,date,,administration,67,67
+BiBBS_CohortInfo.crm_participants.MotherMonthOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherMonthOfBirth,Mother's month of birth,integer,,administration,5726,5667
+BiBBS_CohortInfo.crm_participants.MotherYearOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherYearOfBirth,Mother's year of birth,integer,,administration,5726,5667
+BiBBS_CohortInfo.crm_participants.MotherMonthOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherMonthOfDeath,Mother's month of death,integer,,administration,13,13
+BiBBS_CohortInfo.crm_participants.MotherYearOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherYearOfDeath,Mother's year of death,integer,,administration,13,13
+BiBBS_CohortInfo.crm_participants.MotherMonthWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherMonthWithdrawal,Mother's month of withdrawal,integer,,administration,67,67
+BiBBS_CohortInfo.crm_participants.MotherYearWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherYearWithdrawal,Mother's year of withdrawal,integer,,administration,67,67
+BiBBS_CohortInfo.crm_participants.MotherStatus,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherStatus,Mother's participant status,categorical,[0 Deceased/withdrawn] [1 Active],administration,5727,5668
+BiBBS_CohortInfo.crm_participants.BiBBSChildID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,BiBBSChildID,Child's BiBBS person ID,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.ChildPersonID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildPersonID,CRM child identifier,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.ChildNHSNumber,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildNHSNumber,Child's NHS number,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.ChildSex,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildSex,Child's gender,categorical,[0 Male] [1 Female],gender,5288,5229
+BiBBS_CohortInfo.crm_participants.ChildDateOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildDateOfBirth,Child's date of birth,date,,administration,5295,5236
+BiBBS_CohortInfo.crm_participants.ChildDateOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildDateOfDeath,Child's date of death,date,,administration,26,26
+BiBBS_CohortInfo.crm_participants.ChildDateOfWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildDateOfWithdrawal,Child's date of withdrawal,date,,administration,30,30
+BiBBS_CohortInfo.crm_participants.ChildMonthOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildMonthOfBirth,Child's month of birth,integer,,administration,5295,5236
+BiBBS_CohortInfo.crm_participants.ChildYearOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildYearOfBirth,Child's year of birth,integer,,administration,5295,5236
+BiBBS_CohortInfo.crm_participants.ChildMonthOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildMonthOfDeath,Child's month of death,integer,,administration,26,26
+BiBBS_CohortInfo.crm_participants.ChildYearOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildYearOfDeath,Child's year of death,integer,,administration,26,26
+BiBBS_CohortInfo.crm_participants.ChildMonthWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildMonthWithdrawal,Child's month of withdrawal,integer,,administration,30,30
+BiBBS_CohortInfo.crm_participants.ChildYearWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildYearWithdrawal,Child's year of withdrawal,integer,,administration,30,30
+BiBBS_CohortInfo.crm_participants.ChildStatus,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildStatus,Child's participant status,categorical,[0 Deceased/withdrawn] [1 Active],administration,5727,5668
+BiBBS_CohortInfo.crm_participants.BiBBSPartnerID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,BiBBSPartnerID,Partner's BiBBS person ID,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.PartnerPersonID,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerPersonID,CRM partner identifier,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.PartnerNHSNumber,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerNHSNumber,Partner's NHS number,text,,administration,5727,5668
+BiBBS_CohortInfo.crm_participants.PartnerAgeAtDeliveryMonths,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerAgeAtDeliveryMonths,Partner's age at child's birth (completed months),integer,,age,415,411
+BiBBS_CohortInfo.crm_participants.PartnerAgeAtDeliveryYears,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerAgeAtDeliveryYears,Partner's age at child's birth (completed years),integer,,age,415,411
+BiBBS_CohortInfo.crm_participants.PartnerDateOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerDateOfBirth,Partner's date of birth,date,,administration,439,435
+BiBBS_CohortInfo.crm_participants.PartnerDateOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerDateOfDeath,Partner's date of death,date,,administration,3,3
+BiBBS_CohortInfo.crm_participants.PartnerDateOfWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerDateOfWithdrawal,Partner's date of withdrawal,date,,administration,2,2
+BiBBS_CohortInfo.crm_participants.PartnerMonthOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerMonthOfBirth,Partner's month of birth,integer,,administration,439,435
+BiBBS_CohortInfo.crm_participants.PartnerYearOfBirth,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerYearOfBirth,Partner's year of birth,integer,,administration,439,435
+BiBBS_CohortInfo.crm_participants.PartnerMonthOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerMonthOfDeath,Partner's month of death,integer,,administration,3,3
+BiBBS_CohortInfo.crm_participants.PartnerYearOfDeath,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerYearOfDeath,Partner's year of death,integer,,administration,3,3
+BiBBS_CohortInfo.crm_participants.PartnerMonthWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerMonthWithdrawal,Partner's month of withdrawal,integer,,administration,2,2
+BiBBS_CohortInfo.crm_participants.PartnerYearWithdrawal,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerYearWithdrawal,Partner's year of withdrawal,integer,,administration,2,2
+BiBBS_CohortInfo.crm_participants.PartnerStatus,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerStatus,Partner's participant status,categorical,[0 Deceased/withdrawn] [1 Active],administration,5727,5668
+BiBBS_CohortInfo.crm_participants.MotherWithdrawalLevel,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherWithdrawalLevel,Withdrawal level,categorical,[1 Partial] [2 Complete],administration,67,67
+BiBBS_CohortInfo.crm_participants.MotherWithdrawLinkage,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,MotherWithdrawLinkage,,integer,,administration,58,58
+BiBBS_CohortInfo.crm_participants.ChildWithdrawalLevel,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildWithdrawalLevel,Withdrawal level,categorical,[1 Partial] [2 Complete],administration,30,30
+BiBBS_CohortInfo.crm_participants.ChildWithdrawLinkage,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,ChildWithdrawLinkage,,integer,,administration,27,27
+BiBBS_CohortInfo.crm_participants.PartnerWithdrawalLevel,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerWithdrawalLevel,Withdrawal level,categorical,[1 Partial] [2 Complete],administration,2,2
+BiBBS_CohortInfo.crm_participants.PartnerWithdrawLinkage,BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,PartnerWithdrawLinkage,,integer,,administration,2,2
+BiBBS_CohortInfo.participants.BiBBSPersonID,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,BiBBSPersonID,Unique participant identifier,text,,administration,10224,10224
+BiBBS_CohortInfo.participants.ParticipantType,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,ParticipantType,Role of participant in cohort family structure,text,,administration,10224,10224
+BiBBS_CohortInfo.participants.Sex,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,Sex,Participant's sex,categorical,[0 Male] [1 Female],gender,9794,9794
+BiBBS_CohortInfo.participants.DateOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,DateOfBirth,Participant date of birth (restricted),date,,age,10223,10223
+BiBBS_CohortInfo.participants.MonthOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,MonthOfBirth,Participant month of birth,integer,,age,10223,10223
+BiBBS_CohortInfo.participants.YearOfBirth,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,YearOfBirth,Participant year of birth,integer,,age,10223,10223
+BiBBS_CohortInfo.participants.ParticipantStatus,BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,ParticipantStatus,Participation status,categorical,[0 Deceased/withdrawn] [1 Active],administration,10224,10224
+BiBBS_CohortInfo.pregnancies.BiBBSPregnancyID,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,BiBBSPregnancyID,Unique pregnancy identifier,text,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.BiBBSPregNumber,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,BiBBSPregNumber,Pregnancy number within BiBBS; retrospective mothers ordered by DOB,integer,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.NumRegistrableBirths,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,NumRegistrableBirths,Number of registrable births in the pregnancy,integer,,pregnancy,5236,5236
+BiBBS_CohortInfo.pregnancies.BiBBSMotherID,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,BiBBSMotherID,Alias of BiBPersonID indicating mother role,text,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.RecruitmentDate,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,RecruitmentDate,Date of recruitment (restricted),date,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.RecruitmentMonth,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,RecruitmentMonth,Month of recruitment,integer,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.RecruitmentYear,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,RecruitmentYear,Year of recruitment,integer,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.MotherAgeRecruitedYears,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,5667,5667
+BiBBS_CohortInfo.pregnancies.MotherAgeAtDeliveryYears,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,MotherAgeAtDeliveryYears,Mother's age at delivery (years),integer,,age,5235,5235
+BiBBS_CohortInfo.pregnancies.DateOfDelivery,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,DateOfDelivery,Date of delivery for the pregnancy (restricted),date,,pregnancy,5236,5236
+BiBBS_CohortInfo.pregnancies.MonthOfDelivery,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,MonthOfDelivery,Month of delivery,integer,,pregnancy,5236,5236
+BiBBS_CohortInfo.pregnancies.YearOfDelivery,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,YearOfDelivery,Year of delivery,integer,,pregnancy,5236,5236
+BiBBS_CohortInfo.pregnancies.BiBBSPartnerID,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,BiBBSPartnerID,Alias of BiBPersonID indicating partner role,text,,administration,5668,5668
+BiBBS_CohortInfo.pregnancies.PartnerAgeAtDeliveryYears,BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,PartnerAgeAtDeliveryYears,Partner's age at delivery (years),integer,,age,411,411

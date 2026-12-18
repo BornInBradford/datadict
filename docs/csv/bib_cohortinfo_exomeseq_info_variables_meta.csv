@@ -1,9 +1,12 @@
 variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
-BiB_CohortInfo.exomeseq_info.BiBPersonID,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiBPersonID,,text,,,3265,3092
-BiB_CohortInfo.exomeseq_info.lab_id1,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,lab_id1,,text,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.ParticipantType,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,ParticipantType,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.Gender,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Gender,,integer,,gender,3265,3092
-BiB_CohortInfo.exomeseq_info.lab_id2,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,lab_id2,,text,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.exseq_phase,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,exseq_phase,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.copies,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,copies,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.passed_qc,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,passed_qc,Exome sequence data in post-QC variant call files,categorical,[1 Yes],administration,2804,2791
+BiB_CohortInfo.exomeseq_info.BiBPersonID,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiBPersonID,Person Identifier,text,,,22414,22238
+BiB_CohortInfo.exomeseq_info.ParticipantType,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,ParticipantType,Participant Type,categorical,[1 Child] [2 Mother] [3 Father],administration,22414,22238
+BiB_CohortInfo.exomeseq_info.Gender,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Gender,Gender,categorical,[1 Female] [2 Male],gender,22414,22238
+BiB_CohortInfo.exomeseq_info.LabID_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,LabID_GRCh37,Lab ID for GRCh37 data,text,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.Copies_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Copies_GRCh37,Number of sample copies per participant for GRCh37 data,integer,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.Passed_QC_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh37,Did GRCh37 sample pass QC?,integer,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.LabID_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,LabID_GRCh38,Lab ID for GRCh38 data,text,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.Copies_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Copies_GRCh38,Number of sample copies per participant for GRCh38 data,integer,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.Passed_QC_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh38,Did GRCh38 sample pass QC?,integer,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.has_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,has_GRCh37,Does participant have GRCh37 data?,integer,,administration,22414,22238
+BiB_CohortInfo.exomeseq_info.has_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,has_GRCh38,Does participant have GRCh38 data?,integer,,administration,22414,22238

@@ -1,9 +1,14 @@
 variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
-BiB_CohortInfo.child_info.BiBPersonID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBPersonID,,text,,,13858,13858
-BiB_CohortInfo.child_info.has_child_info,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,has_child_info,Has person information child,integer,,administration,13858,13858
-BiB_CohortInfo.child_info.admincbirthorder,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincbirthorder,Child birth order,integer,,childbirth,13858,13858
-BiB_CohortInfo.child_info.admincdobagefm,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagefm,Father age at child date of birth (months),integer,,age,3488,3488
-BiB_CohortInfo.child_info.admincdobagefy,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagefy,Father age at child date of birth (years),integer,,age,3488,3488
-BiB_CohortInfo.child_info.admincdobagemm,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagemm,Mother age at child date of birth (months),integer,,age,13858,13858
-BiB_CohortInfo.child_info.admincdobagemy,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagemy,Mother age at child date of birth (years),integer,,age,13858,13858
-BiB_CohortInfo.child_info.admincgender,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincgender,Child gender,categorical,[1 Male] [2 Female],gender,13857,13857
+BiB_CohortInfo.child_info.PregnancyID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,PregnancyID,BiB pregnancy ID,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBPregNumber,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBPregNumber,BiB cohort pregnancy number,integer,,administration,13858,13675
+BiB_CohortInfo.child_info.NumRegistrableBirths,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,NumRegistrableBirths,Number of registerable births in the pregnancy,integer,,pregnancy,13858,13675
+BiB_CohortInfo.child_info.BiBChildID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBChildID,Alias of BiBPersonID indicating child role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBMotherID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBMotherID,Alias of BiBPersonID indicating mother role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBFatherID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBFatherID,Alias of BiBPersonID indicating father role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.ChildSex,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildSex,Child's sex,categorical,[0 Male] [1 Female],gender,13857,13674
+BiB_CohortInfo.child_info.ChildDateOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildDateOfBirth,Child's date of birth (restricted),date,,age,13858,13675
+BiB_CohortInfo.child_info.ChildYearOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildYearOfBirth,Child's year of birth,integer,,age,13858,13675
+BiB_CohortInfo.child_info.ChildMonthOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildMonthOfBirth,Child's month of birth,integer,,age,13858,13675
+BiB_CohortInfo.child_info.MotherAgeRecruitedYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,13858,13675
+BiB_CohortInfo.child_info.MotherAgeAtDeliveryYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,MotherAgeAtDeliveryYears,Mother's age at delivery (years),integer,,age,13858,13675
+BiB_CohortInfo.child_info.FatherAgeAtDeliveryYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,FatherAgeAtDeliveryYears,Father's age at delivery (years),integer,,age,3488,3444

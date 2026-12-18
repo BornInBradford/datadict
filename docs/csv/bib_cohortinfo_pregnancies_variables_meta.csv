@@ -1,0 +1,16 @@
+variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
+BiB_CohortInfo.pregnancies.PregnancyID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,PregnancyID,Unique pregnancy identifier,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.BiBPregNumber,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBPregNumber,Pregnancy number within the cohort,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.NumRegistrableBirths,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,NumRegistrableBirths,Number of registrable births resulting from the pregnancy,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.BiBMotherID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBMotherID,Alias of BiBPersonID indicating mother role,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.BiBFatherID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBFatherID,Alias of BiBPersonID indicating father role,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.DateRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,DateRecruited,Date of recruitment for the pregnancy (restricted),date,,administration,13776,13776
+BiB_CohortInfo.pregnancies.YearRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,YearRecruited,Year of recruitment,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.MonthRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MonthRecruited,Month of recruitment,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.MotherAgeRecruitedYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,13776,13776
+BiB_CohortInfo.pregnancies.FatherAgeRecruitedYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,FatherAgeRecruitedYears,Father's age at recruitment (years),integer,,age,3455,3455
+BiB_CohortInfo.pregnancies.DateOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,DateOfDelivery,Date of delivery for the pregnancy (restricted),date,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.YearOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,YearOfDelivery,Year of delivery,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.MonthOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MonthOfDelivery,Month of delivery,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.MotherAgeAtDeliveryYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MotherAgeAtDeliveryYears,Mother's age at delivery (years),integer,,age,13675,13675
+BiB_CohortInfo.pregnancies.FatherAgeAtDeliveryYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,FatherAgeAtDeliveryYears,Father's age at delivery (years),integer,,age,3444,3444

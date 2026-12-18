@@ -1,71 +1,4 @@
 variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
-BiB_CohortInfo.person_info.BiBPersonID,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,BiBPersonID,BiB person identifier,text,,,29664,29664
-BiB_CohortInfo.person_info.PersonID,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,PersonID,Legacy BiB person identifier,integer,,administration,29664,29664
-BiB_CohortInfo.person_info.ParticipantType,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,ParticipantType,Participant type - position in cohort family,text,,administration,29664,29664
-BiB_CohortInfo.person_info.ParticipantType_cat,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,ParticipantType_cat,Participant type (categorical),categorical,[1 Mother] [2 Child] [3 Father],administration,29664,29664
-BiB_CohortInfo.person_info.Gender,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,Gender,Participant gender,text,,gender,29664,29664
-BiB_CohortInfo.person_info.Gender_cat,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,Gender_cat,Participant gender (categorical),categorical,[1 Female] [2 Male] [3 Indeterminate],gender,29664,29664
-BiB_CohortInfo.person_info.DateOfBirth,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,DateOfBirth,Participant date of birth,date,,age,29664,29664
-BiB_CohortInfo.person_info.YearOfBirth,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,YearOfBirth,Participant year of birth,integer,,age,29664,29664
-BiB_CohortInfo.person_info.MonthOfBirth,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,MonthOfBirth,Participant month of birth,integer,,age,29664,29664
-BiB_CohortInfo.person_info.BiBFatherID,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,BiBFatherID,BiB person identifier of child's father,text,,administration,29664,29664
-BiB_CohortInfo.person_info.BiBMotherID,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,BiBMotherID,BiB person identifier of child's mother,text,,administration,29664,29664
-BiB_CohortInfo.person_info.BiBPregNumber,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,BiBPregNumber,BiB cohort pregnancy number,text,,administration,29664,29664
-BiB_CohortInfo.person_info.PregnancyID,BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,PregnancyID,Legacy BiB pregnancy ID,text,,administration,29664,29664
-BiB_CohortInfo.ethnicity.BiBPersonID,BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,BiBPersonID,BiB cohort person ID,text,,,29668,29664
-BiB_CohortInfo.ethnicity.ethnicity16,BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,ethnicity16,Ethnic group - 16 categories,categorical,"[1 English, Welsh, Scottish, Northern Irish or British] [2 Irish] [3 Other White background] [4 White and Black Caribbean] [5 White and Black African] [6 White and Asian] [7 Other Mixed background] [8 Indian] [9 Pakistani] [10 Bangladeshi] [11 Chinese] [12 Other Asian background] [13 African] [14 Caribbean] [15 Other Black, African or Caribbean background] [16 Other ethnic group]",ethnic_group,28867,28864
-BiB_CohortInfo.ethnicity.ethnicity5,BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,ethnicity5,Ethnic group - 5 categories,categorical,"[1 White] [2 Mixed or multiple ethnic groups] [3 Asian or Asian British] [4 Black, Black British, Caribbean or African] [5 Other]",ethnic_group,29411,29407
-BiB_CohortInfo.ethnicity.ethsource,BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,ethsource,Source of ethnicity information,categorical,[1 Baseline] [2 Growing Up] [3 AoW Survey] [4 Education records] [5 Primary care] [6 Mothers ethnicity],ethnic_group,29411,29407
-BiB_CohortInfo.ethnicity.participant_type,BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,participant_type,Participant type,categorical,[1 Mother] [2 Father] [3 Child],administration,29668,29664
-BiB_CohortInfo.related_pairs.id,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,id,,text,,,41602,29579
-BiB_CohortInfo.related_pairs.id_relation,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,id_relation,ID of relation,text,,,41602,29579
-BiB_CohortInfo.related_pairs.relationship,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,relationship,Type of relationship,text,,,41602,29579
-BiB_CohortInfo.related_pairs.ParticipantType,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,ParticipantType,Cohort participant type of subject,text,,,41602,29579
-BiB_CohortInfo.related_pairs.ParticipantType_relation,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,ParticipantType_relation,Cohort participant type of relation,text,,,41602,29579
-BiB_CohortInfo.related_pairs.PregnancyID,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,PregnancyID,,text,,,41602,29579
-BiB_CohortInfo.related_pairs.BiBPregNumber,BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,BiBPregNumber,,text,,,41602,29579
-BiB_CohortInfo.child_info.BiBPersonID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBPersonID,,text,,,13858,13858
-BiB_CohortInfo.child_info.has_child_info,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,has_child_info,Has person information child,integer,,administration,13858,13858
-BiB_CohortInfo.child_info.admincbirthorder,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincbirthorder,Child birth order,integer,,childbirth,13858,13858
-BiB_CohortInfo.child_info.admincdobagefm,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagefm,Father age at child date of birth (months),integer,,age,3488,3488
-BiB_CohortInfo.child_info.admincdobagefy,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagefy,Father age at child date of birth (years),integer,,age,3488,3488
-BiB_CohortInfo.child_info.admincdobagemm,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagemm,Mother age at child date of birth (months),integer,,age,13858,13858
-BiB_CohortInfo.child_info.admincdobagemy,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincdobagemy,Mother age at child date of birth (years),integer,,age,13858,13858
-BiB_CohortInfo.child_info.admincgender,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,admincgender,Child gender,categorical,[1 Male] [2 Female],gender,13857,13857
-BiB_CohortInfo.father_info.BiBPersonID,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,BiBPersonID,,text,,,3353,3353
-BiB_CohortInfo.father_info.has_father_info,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,has_father_info,Has person information father,integer,,administration,3353,3353
-BiB_CohortInfo.father_info.adminfagerecm,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfagerecm,Father age at recruitment (months),integer,,age,3353,3353
-BiB_CohortInfo.father_info.adminfagerecy,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfagerecy,Father age at recruitment (years),integer,,age,3353,3353
-BiB_CohortInfo.father_info.adminfgender,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfgender,Father gender,categorical,[1 Male] [2 Female],gender,3353,3353
-BiB_CohortInfo.father_info.adminfnbibch,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfnbibch,Number of BiB children (father),integer,,administration,3353,3353
-BiB_CohortInfo.father_info.adminfnbibpr,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfnbibpr,Number of BiB pregnancies (father),integer,,administration,3353,3353
-BiB_CohortInfo.father_info.adminfnfbqall,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfnfbqall,Number of baseline questionnaires (father),integer,,administration,3353,3353
-BiB_CohortInfo.father_info.adminfrecdate,BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,adminfrecdate,Father date of recruitment,date,,administration,3353,3353
-BiB_CohortInfo.mother_info.BiBPersonID,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,BiBPersonID,,text,,,12453,12453
-BiB_CohortInfo.mother_info.has_mother_info,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,has_mother_info,Has person information mother,integer,,administration,12453,12453
-BiB_CohortInfo.mother_info.adminmagerecm,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmagerecm,Mother age at recruitment (months),integer,,age,12453,12453
-BiB_CohortInfo.mother_info.adminmagerecy,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmagerecy,Mother age at recruitment (years),integer,,age,12453,12453
-BiB_CohortInfo.mother_info.adminmgender,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmgender,Mother gender,categorical,[1 Male] [2 Female],gender,12453,12453
-BiB_CohortInfo.mother_info.adminmnbibch,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmnbibch,Number of BiB children,integer,,administration,12453,12453
-BiB_CohortInfo.mother_info.adminmnbibpr,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmnbibpr,Number of BiB pregnancies,integer,,administration,12453,12453
-BiB_CohortInfo.mother_info.adminmnmbqall,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmnmbqall,Number of baseline questionnaires,integer,,administration,12453,12453
-BiB_CohortInfo.mother_info.adminmrecdate,BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,adminmrecdate,Mother date of recruitment,date,,administration,12453,12453
-BiB_CohortInfo.id_linkage.PregnancyID,BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,PregnancyID,Pregnancy identifier,text,,,13959,13776
-BiB_CohortInfo.id_linkage.BiBPregNumber,BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,BiBPregNumber,Pregnancy number within BiB,integer,,administration,13959,13776
-BiB_CohortInfo.id_linkage.BiBMotherID,BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,BiBMotherID,Mother identifier,text,,administration,13959,13776
-BiB_CohortInfo.id_linkage.BiBFatherID,BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,BiBFatherID,Father identifier,text,,administration,13959,13776
-BiB_CohortInfo.id_linkage.BiBChildID,BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,BiBChildID,Child identifier,text,,administration,13959,13776
-BiB_CohortInfo.preg_info.BiBPersonID,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,BiBPersonID,,text,,,13776,12453
-BiB_CohortInfo.preg_info.BiBPregNumber,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,BiBPregNumber,,integer,,administration,13776,12453
-BiB_CohortInfo.preg_info.has_preg_info,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,has_preg_info,Has pregnancy information,integer,,pregnancy,13776,12453
-BiB_CohortInfo.preg_info.PregnancyID,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,PregnancyID,Legacy BiB Pregnancy ID,text,,administration,13776,12453
-BiB_CohortInfo.preg_info.adminpagebookmm,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagebookmm,Mother age in months at pregnancy booking date,integer,,age,13176,11926
-BiB_CohortInfo.preg_info.adminpagebookmy,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagebookmy,Mother age in years at pregnancy booking date,integer,,age,13176,11926
-BiB_CohortInfo.preg_info.adminpagerecfm,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagerecfm,Father age at this pregnancy recruitment (months),integer,,age,3455,3356
-BiB_CohortInfo.preg_info.adminpagerecfy,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagerecfy,Father age at this pregnancy recruitment (years),integer,,age,3455,3356
-BiB_CohortInfo.preg_info.adminpagerecmm,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagerecmm,Mother age at this pregnancy recruitment (months),integer,,age,13776,12453
-BiB_CohortInfo.preg_info.adminpagerecmy,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpagerecmy,Mother age at this pregnancy recruitment (years),integer,,age,13776,12453
-BiB_CohortInfo.preg_info.adminpnbirths,BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,adminpnbirths,Number of registerable births,integer,,childbirth,13580,12265
 BiB_CohortInfo.genotyping_info.id,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,id,,text,,,21256,20710
 BiB_CohortInfo.genotyping_info.ParticipantType,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,ParticipantType,BiB participant type,categorical,[1 Child] [2 Father] [3 Mother],administration,21256,20710
 BiB_CohortInfo.genotyping_info.Gender,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,Gender,Participant Gender,categorical,[1 Female] [2 Male],gender,21256,20710
@@ -77,14 +10,17 @@ BiB_CohortInfo.genotyping_info.copies,BiB_CohortInfo.genotyping_info,BiB_CohortI
 BiB_CohortInfo.genotyping_info.has_BiB12v1_0,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,has_BiB12v1_0,Has BiB12 Version 1.0 HumanCoreExome Chip,integer,,administration,21256,20710
 BiB_CohortInfo.genotyping_info.has_BiB12v1_1,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,has_BiB12v1_1,Has BiB12 Version 1.1 HumanCoreExome Chip,integer,,administration,21256,20710
 BiB_CohortInfo.genotyping_info.has_BiB24v1_0,BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,has_BiB24v1_0,Has BiB24 Version 1.0 HumanCoreExome Chip,integer,,administration,21256,20710
-BiB_CohortInfo.exomeseq_info.BiBPersonID,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiBPersonID,,text,,,3265,3092
-BiB_CohortInfo.exomeseq_info.lab_id1,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,lab_id1,,text,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.ParticipantType,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,ParticipantType,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.Gender,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Gender,,integer,,gender,3265,3092
-BiB_CohortInfo.exomeseq_info.lab_id2,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,lab_id2,,text,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.exseq_phase,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,exseq_phase,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.copies,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,copies,,integer,,administration,3265,3092
-BiB_CohortInfo.exomeseq_info.passed_qc,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,passed_qc,Exome sequence data in post-QC variant call files,categorical,[1 Yes],administration,2804,2791
+BiB_CohortInfo.exomeseq_info.BiBPersonID,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiBPersonID,Person Identifier,text,,,22414,22238
+BiB_CohortInfo.exomeseq_info.ParticipantType,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,ParticipantType,Participant Type,categorical,[1 Child] [2 Mother] [3 Father],administration,22414,22238
+BiB_CohortInfo.exomeseq_info.Gender,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Gender,Gender,categorical,[1 Female] [2 Male],gender,22414,22238
+BiB_CohortInfo.exomeseq_info.LabID_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,LabID_GRCh37,Lab ID for GRCh37 data,text,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.Copies_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Copies_GRCh37,Number of sample copies per participant for GRCh37 data,integer,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.Passed_QC_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh37,Did GRCh37 sample pass QC?,integer,,administration,3265,3092
+BiB_CohortInfo.exomeseq_info.LabID_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,LabID_GRCh38,Lab ID for GRCh38 data,text,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.Copies_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Copies_GRCh38,Number of sample copies per participant for GRCh38 data,integer,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.Passed_QC_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh38,Did GRCh38 sample pass QC?,integer,,administration,19999,19948
+BiB_CohortInfo.exomeseq_info.has_GRCh37,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,has_GRCh37,Does participant have GRCh37 data?,integer,,administration,22414,22238
+BiB_CohortInfo.exomeseq_info.has_GRCh38,BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,has_GRCh38,Does participant have GRCh38 data?,integer,,administration,22414,22238
 BiB_CohortInfo.dnam_info.BiBPersonID,BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,BiBPersonID,BiB person identifier,text,,,1885,1883
 BiB_CohortInfo.dnam_info.ParticipantType,BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,ParticipantType,BiB Participant Type vs Control,categorical,[1 Child] [2 Mother] [3 Control],administration,1885,1883
 BiB_CohortInfo.dnam_info.BiBMotherID,BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,BiBMotherID,BiB person identifier of child's mother,text,,administration,1885,1883
@@ -94,3 +30,73 @@ BiB_CohortInfo.dnam_info.lab_id,BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_inf
 BiB_CohortInfo.dnam_info.replicate,BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,replicate,Replicate analysis of same sample,integer,,administration,1885,1883
 BiB_CohortInfo.dnam_controls.ParticipantType,BiB_CohortInfo.dnam_controls,BiB_CohortInfo,dnam_controls,ParticipantType,BiB Participant Type vs Control,categorical,[1 Child] [2 Mother] [3 Control],administration,25,1
 BiB_CohortInfo.dnam_controls.lab_id,BiB_CohortInfo.dnam_controls,BiB_CohortInfo,dnam_controls,lab_id,Lab-assigned sample ID,text,,,25,1
+BiB_CohortInfo.child_info.PregnancyID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,PregnancyID,BiB pregnancy ID,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBPregNumber,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBPregNumber,BiB cohort pregnancy number,integer,,administration,13858,13675
+BiB_CohortInfo.child_info.NumRegistrableBirths,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,NumRegistrableBirths,Number of registerable births in the pregnancy,integer,,pregnancy,13858,13675
+BiB_CohortInfo.child_info.BiBChildID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBChildID,Alias of BiBPersonID indicating child role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBMotherID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBMotherID,Alias of BiBPersonID indicating mother role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.BiBFatherID,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiBFatherID,Alias of BiBPersonID indicating father role,text,,administration,13858,13675
+BiB_CohortInfo.child_info.ChildSex,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildSex,Child's sex,categorical,[0 Male] [1 Female],gender,13857,13674
+BiB_CohortInfo.child_info.ChildDateOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildDateOfBirth,Child's date of birth (restricted),date,,age,13858,13675
+BiB_CohortInfo.child_info.ChildYearOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildYearOfBirth,Child's year of birth,integer,,age,13858,13675
+BiB_CohortInfo.child_info.ChildMonthOfBirth,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,ChildMonthOfBirth,Child's month of birth,integer,,age,13858,13675
+BiB_CohortInfo.child_info.MotherAgeRecruitedYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,13858,13675
+BiB_CohortInfo.child_info.MotherAgeAtDeliveryYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,MotherAgeAtDeliveryYears,Mother's age at delivery (years),integer,,age,13858,13675
+BiB_CohortInfo.child_info.FatherAgeAtDeliveryYears,BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,FatherAgeAtDeliveryYears,Father's age at delivery (years),integer,,age,3488,3444
+BiB_CohortInfo.participants.BiBPersonID,BiB_CohortInfo.participants,BiB_CohortInfo,participants,BiBPersonID,Unique participant identifier,text,,administration,29664,29664
+BiB_CohortInfo.participants.PersonID,BiB_CohortInfo.participants,BiB_CohortInfo,participants,PersonID,Legacy participant identifier,integer,,administration,29664,29664
+BiB_CohortInfo.participants.ParticipantType,BiB_CohortInfo.participants,BiB_CohortInfo,participants,ParticipantType,Role of participant in cohort family structure,text,,administration,29664,29664
+BiB_CohortInfo.participants.Sex,BiB_CohortInfo.participants,BiB_CohortInfo,participants,Sex,Participant sex,categorical,[0 Male] [1 Female],gender,29663,29663
+BiB_CohortInfo.participants.DateOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,DateOfBirth,Participant date of birth (restricted),date,,age,29664,29664
+BiB_CohortInfo.participants.YearOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,YearOfBirth,Participant year of birth,integer,,age,29664,29664
+BiB_CohortInfo.participants.MonthOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,MonthOfBirth,Participant month of birth,integer,,age,29664,29664
+BiB_CohortInfo.participants.ParticipationStatus,BiB_CohortInfo.participants,BiB_CohortInfo,participants,ParticipationStatus,Participant participation status in the cohort,categorical,[0 Deceased/withdrawn] [1 Active],administration,29664,29664
+BiB_CohortInfo.pregnancies.PregnancyID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,PregnancyID,Unique pregnancy identifier,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.BiBPregNumber,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBPregNumber,Pregnancy number within the cohort,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.NumRegistrableBirths,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,NumRegistrableBirths,Number of registrable births resulting from the pregnancy,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.BiBMotherID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBMotherID,Alias of BiBPersonID indicating mother role,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.BiBFatherID,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiBFatherID,Alias of BiBPersonID indicating father role,text,,administration,13776,13776
+BiB_CohortInfo.pregnancies.DateRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,DateRecruited,Date of recruitment for the pregnancy (restricted),date,,administration,13776,13776
+BiB_CohortInfo.pregnancies.YearRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,YearRecruited,Year of recruitment,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.MonthRecruited,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MonthRecruited,Month of recruitment,integer,,administration,13776,13776
+BiB_CohortInfo.pregnancies.MotherAgeRecruitedYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MotherAgeRecruitedYears,Mother's age at recruitment (years),integer,,age,13776,13776
+BiB_CohortInfo.pregnancies.FatherAgeRecruitedYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,FatherAgeRecruitedYears,Father's age at recruitment (years),integer,,age,3455,3455
+BiB_CohortInfo.pregnancies.DateOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,DateOfDelivery,Date of delivery for the pregnancy (restricted),date,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.YearOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,YearOfDelivery,Year of delivery,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.MonthOfDelivery,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MonthOfDelivery,Month of delivery,integer,,pregnancy,13675,13675
+BiB_CohortInfo.pregnancies.MotherAgeAtDeliveryYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,MotherAgeAtDeliveryYears,Mother's age at delivery (years),integer,,age,13675,13675
+BiB_CohortInfo.pregnancies.FatherAgeAtDeliveryYears,BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,FatherAgeAtDeliveryYears,Father's age at delivery (years),integer,,age,3444,3444
+BiB_CohortInfo.ethnicity_child.BiBPersonID,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,BiBPersonID,BiB personal identifier,text,,administration,13858,13858
+BiB_CohortInfo.ethnicity_child.participant_type,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,participant_type,Participant type,text,,administration,13858,13858
+BiB_CohortInfo.ethnicity_child.source,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,source,Data source,text,,administration,13858,13858
+BiB_CohortInfo.ethnicity_child.Age_Mths,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,Age_Mths,Age in months at time of ethnicity assignment,integer,,age,12948,12948
+BiB_CohortInfo.ethnicity_child.Age_Yrs,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,Age_Yrs,Age in years at time of ethnicity assignment,integer,,age,12948,12948
+BiB_CohortInfo.ethnicity_child.Ethnicity_Detailed,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,Ethnicity_Detailed,"Ethnicity (ONS 19-category classification, harmonised)",categorical,"[1 Indian] [2 Pakistani] [3 Bangladeshi] [4 Chinese] [5 Other Asian background] [6 African] [7 Caribbean] [8 Other Black, African or Caribbean background] [9 White and Black Caribbean] [10 White and Black African] [11 White and Asian] [12 Other Mixed background] [13 English, Welsh, Scottish, Northern Irish or British] [14 Irish] [17 Other White background] [18 Arab] [19 Other ethnic group]",ethnic_group,13818,13818
+BiB_CohortInfo.ethnicity_child.Ethnicity_Broad,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,Ethnicity_Broad,"Ethnicity (ONS 5-category classification, derived from detailed)",categorical,[1 Asian] [2 Black] [3 Mixed] [4 White] [5 Other],ethnic_group,13818,13818
+BiB_CohortInfo.ethnicity_child.ethnicity_raw_text,BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,ethnicity_raw_text,Ethnicity raw text variable,text,,ethnic_group,13858,13858
+BiB_CohortInfo.ethnicity_father.BiBPersonID,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,BiBPersonID,BiB person identifier,text,,administration,3353,3353
+BiB_CohortInfo.ethnicity_father.participant_type,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,participant_type,Participant type,text,,administration,3353,3353
+BiB_CohortInfo.ethnicity_father.Age_Mths_baseline,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Age_Mths_baseline,Age in months at time of ethnicity measurement,integer,,age,3178,3178
+BiB_CohortInfo.ethnicity_father.Age_Yrs_baseline,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Age_Yrs_baseline,Age in years at time of ethnicity measurement,integer,,age,3178,3178
+BiB_CohortInfo.ethnicity_father.Ethnicity_Detailed_baseline,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Ethnicity_Detailed_baseline,"Ethnicity (ONS 19-category classification, harmonised)",categorical,"[1 Indian] [2 Pakistani] [3 Bangladeshi] [4 Chinese] [5 Other Asian background] [6 African] [7 Caribbean] [8 Other Black, African or Caribbean background] [9 White and Black Caribbean] [10 White and Black African] [11 White and Asian] [12 Other Mixed background] [13 English, Welsh, Scottish, Northern Irish or British] [14 Irish] [17 Other White background] [18 Arab] [19 Other ethnic group]",ethnic_group,100,100
+BiB_CohortInfo.ethnicity_father.Ethnicity_Broad_baseline,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Ethnicity_Broad_baseline,"Ethnicity (ONS 5-category classification, derived from detailed)",categorical,[1 Asian] [2 Black] [3 Mixed] [4 White] [5 Other],ethnic_group,3178,3178
+BiB_CohortInfo.ethnicity_father.source_latest,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,source_latest,Data source,text,,administration,3353,3353
+BiB_CohortInfo.ethnicity_father.Age_Mths_latest,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Age_Mths_latest,Age in months at time of ethnicity measurement,integer,,age,3322,3322
+BiB_CohortInfo.ethnicity_father.Age_Yrs_latest,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Age_Yrs_latest,Age in years at time of ethnicity measurement,integer,,age,3322,3322
+BiB_CohortInfo.ethnicity_father.Ethnicity_Detailed_latest,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Ethnicity_Detailed_latest,"Ethnicity (ONS 19-category classification, harmonised)",categorical,"[1 Indian] [2 Pakistani] [3 Bangladeshi] [4 Chinese] [5 Other Asian background] [6 African] [7 Caribbean] [8 Other Black, African or Caribbean background] [9 White and Black Caribbean] [10 White and Black African] [11 White and Asian] [12 Other Mixed background] [13 English, Welsh, Scottish, Northern Irish or British] [14 Irish] [17 Other White background] [18 Arab] [19 Other ethnic group]",ethnic_group,2135,2135
+BiB_CohortInfo.ethnicity_father.Ethnicity_Broad_latest,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,Ethnicity_Broad_latest,"Ethnicity (ONS 5-category classification, derived from detailed)",categorical,[1 Asian] [2 Black] [3 Mixed] [4 White] [5 Other],ethnic_group,3322,3322
+BiB_CohortInfo.ethnicity_father.ethnicity_changed,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,ethnicity_changed,Ethnicity changed from baseline,integer,,ethnic_group,3322,3322
+BiB_CohortInfo.ethnicity_father.ethnicity_became_known,BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,ethnicity_became_known,Ethnicity became known later than recruitment,integer,,ethnic_group,3322,3322
+BiB_CohortInfo.ethnicity_mother.BiBPersonID,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiBPersonID,BiB person identifier,text,,administration,12453,12453
+BiB_CohortInfo.ethnicity_mother.participant_type,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,participant_type,Participant type,text,,administration,12453,12453
+BiB_CohortInfo.ethnicity_mother.Age_Mths_baseline,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Age_Mths_baseline,Age in months at time of ethnicity measurement,integer,,age,10509,10509
+BiB_CohortInfo.ethnicity_mother.Age_Yrs_baseline,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Age_Yrs_baseline,Age in years at time of ethnicity measurement,integer,,age,10509,10509
+BiB_CohortInfo.ethnicity_mother.Ethnicity_Detailed_baseline,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Ethnicity_Detailed_baseline,"Ethnicity (ONS 19-category classification, harmonised)",categorical,"[1 Indian] [2 Pakistani] [3 Bangladeshi] [4 Chinese] [5 Other Asian background] [6 African] [7 Caribbean] [8 Other Black, African or Caribbean background] [9 White and Black Caribbean] [10 White and Black African] [11 White and Asian] [12 Other Mixed background] [13 English, Welsh, Scottish, Northern Irish or British] [14 Irish] [17 Other White background] [18 Arab] [19 Other ethnic group]",ethnic_group,10509,10509
+BiB_CohortInfo.ethnicity_mother.Ethnicity_Broad_baseline,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Ethnicity_Broad_baseline,"Ethnicity (ONS 5-category classification, derived from detailed)",categorical,[1 Asian] [2 Black] [3 Mixed] [4 White] [5 Other],ethnic_group,10509,10509
+BiB_CohortInfo.ethnicity_mother.source_latest,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,source_latest,Data source,text,,administration,12453,12453
+BiB_CohortInfo.ethnicity_mother.Age_Mths_latest,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Age_Mths_latest,Age in months at time of ethnicity measurement,integer,,age,12262,12262
+BiB_CohortInfo.ethnicity_mother.Age_Yrs_latest,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Age_Yrs_latest,Age in years at time of ethnicity measurement,integer,,age,12262,12262
+BiB_CohortInfo.ethnicity_mother.Ethnicity_Detailed_latest,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Ethnicity_Detailed_latest,"Ethnicity (ONS 19-category classification, harmonised)",categorical,"[1 Indian] [2 Pakistani] [3 Bangladeshi] [4 Chinese] [5 Other Asian background] [6 African] [7 Caribbean] [8 Other Black, African or Caribbean background] [9 White and Black Caribbean] [10 White and Black African] [11 White and Asian] [12 Other Mixed background] [13 English, Welsh, Scottish, Northern Irish or British] [14 Irish] [17 Other White background] [18 Arab] [19 Other ethnic group]",ethnic_group,12262,12262
+BiB_CohortInfo.ethnicity_mother.Ethnicity_Broad_latest,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,Ethnicity_Broad_latest,"Ethnicity (ONS 5-category classification, derived from detailed)",categorical,[1 Asian] [2 Black] [3 Mixed] [4 White] [5 Other],ethnic_group,12262,12262
+BiB_CohortInfo.ethnicity_mother.ethnicity_changed,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,ethnicity_changed,Ethnicity changed from baseline,integer,,ethnic_group,12262,12262
+BiB_CohortInfo.ethnicity_mother.ethnicity_became_known,BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,ethnicity_became_known,Ethnicity became known later than recruitment,integer,,ethnic_group,12262,12262

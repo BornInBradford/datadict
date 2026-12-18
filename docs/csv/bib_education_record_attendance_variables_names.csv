@@ -1,0 +1,13 @@
+project,table,variable
+BiB_Education_Record,attendance,BiBPersonID
+BiB_Education_Record,attendance,school_id
+BiB_Education_Record,attendance,AttendanceYear
+BiB_Education_Record,attendance,SchoolTerm
+BiB_Education_Record,attendance,SchoolTerm_sess
+BiB_Education_Record,attendance,SchoolTerm_ht2sess
+BiB_Education_Record,attendance,SchoolTerm_sessrec
+BiB_Education_Record,attendance,AttendanceReason_cat
+BiB_Education_Record,attendance,AttendanceReason_subcat
+BiB_Education_Record,attendance,date_est
+BiB_Education_Record,attendance,age_months_est
+BiB_Education_Record,attendance,age_years_est

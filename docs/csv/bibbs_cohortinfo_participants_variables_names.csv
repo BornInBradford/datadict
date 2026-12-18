@@ -1,0 +1,8 @@
+project,table,variable
+BiBBS_CohortInfo,participants,BiBBSPersonID
+BiBBS_CohortInfo,participants,ParticipantType
+BiBBS_CohortInfo,participants,Sex
+BiBBS_CohortInfo,participants,DateOfBirth
+BiBBS_CohortInfo,participants,MonthOfBirth
+BiBBS_CohortInfo,participants,YearOfBirth
+BiBBS_CohortInfo,participants,ParticipantStatus

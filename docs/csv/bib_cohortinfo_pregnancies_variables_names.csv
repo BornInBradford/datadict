@@ -1,0 +1,16 @@
+project,table,variable
+BiB_CohortInfo,pregnancies,PregnancyID
+BiB_CohortInfo,pregnancies,BiBPregNumber
+BiB_CohortInfo,pregnancies,NumRegistrableBirths
+BiB_CohortInfo,pregnancies,BiBMotherID
+BiB_CohortInfo,pregnancies,BiBFatherID
+BiB_CohortInfo,pregnancies,DateRecruited
+BiB_CohortInfo,pregnancies,YearRecruited
+BiB_CohortInfo,pregnancies,MonthRecruited
+BiB_CohortInfo,pregnancies,MotherAgeRecruitedYears
+BiB_CohortInfo,pregnancies,FatherAgeRecruitedYears
+BiB_CohortInfo,pregnancies,DateOfDelivery
+BiB_CohortInfo,pregnancies,YearOfDelivery
+BiB_CohortInfo,pregnancies,MonthOfDelivery
+BiB_CohortInfo,pregnancies,MotherAgeAtDeliveryYears
+BiB_CohortInfo,pregnancies,FatherAgeAtDeliveryYears

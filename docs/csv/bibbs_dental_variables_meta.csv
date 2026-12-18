@@ -111,3 +111,48 @@ BiBBS_Dental.bibbs_dental_activity.Pre_Treatment_Par_Score,BiBBS_Dental.bibbs_de
 BiBBS_Dental.bibbs_dental_activity.Post_Treatment_Par_Score,BiBBS_Dental.bibbs_dental_activity,BiBBS_Dental,bibbs_dental_activity,Post_Treatment_Par_Score,Post-treatment Peer Assessment Rating,integer,,administration,0,0
 BiBBS_Dental.bibbs_dental_activity.TRT_Postcode_District,BiBBS_Dental.bibbs_dental_activity,BiBBS_Dental,bibbs_dental_activity,TRT_Postcode_District,Treatment location postcode district,text,,location,31138,5470
 BiBBS_Dental.bibbs_dental_activity.pseudo_contract_number,BiBBS_Dental.bibbs_dental_activity,BiBBS_Dental,bibbs_dental_activity,pseudo_contract_number,Pseudo contract number,integer,,administration,31138,5470
+BiBBS_Dental.flouride_varnish.BiBBSPersonID,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,BiBBSPersonID,BiBBS Person Identifier,text,,administration,2096,2025
+BiBBS_Dental.flouride_varnish.date_in_programme,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,date_in_programme,Date in the programme,date,,administration,2096,2025
+BiBBS_Dental.flouride_varnish.agem_programme,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,agem_programme,Age calculated in months,integer,,age,2096,2025
+BiBBS_Dental.flouride_varnish.optout_flag,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,optout_flag,Opt out flag,categorical,[0 No] [1 Yes],administration,2096,2025
+BiBBS_Dental.flouride_varnish.optout_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,optout_date,Opt out date,date,,administration,42,42
+BiBBS_Dental.flouride_varnish.no_applications,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,no_applications,Number of successful applications for flouride varnish,integer,,administration,1888,1850
+BiBBS_Dental.flouride_varnish.failed_application_unwell,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_unwell,Failed application unwell flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.failed_application_unwilling,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_unwilling,Failed application unwilling flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.failed_application_absent,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_absent,Failed application absent flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.failed_application_sore_mouth,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_sore_mouth,Failed application sore mouth flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.failed_application_left_school,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_left_school,Failed application left school flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.failed_application_other,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,failed_application_other,Failed application other flag,integer,,administration,732,720
+BiBBS_Dental.flouride_varnish.a1_school_code,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a1_school_code,First application school code,text,,administration,1876,1838
+BiBBS_Dental.flouride_varnish.a1_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a1_date,First application date,date,,administration,1888,1850
+BiBBS_Dental.flouride_varnish.a1_agem,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a1_agem,First applicated age in months,integer,,age,1888,1850
+BiBBS_Dental.flouride_varnish.a1_referral_reason,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a1_referral_reason,First application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,1888,1850
+BiBBS_Dental.flouride_varnish.a1_outcome,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a1_outcome,First application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,1888,1850
+BiBBS_Dental.flouride_varnish.a2_school_code,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a2_school_code,Second application school code,text,,administration,1466,1461
+BiBBS_Dental.flouride_varnish.a2_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a2_date,Second application date,date,,administration,1481,1476
+BiBBS_Dental.flouride_varnish.a2_agem,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a2_agem,Second application age in months,integer,,age,1481,1476
+BiBBS_Dental.flouride_varnish.a2_referral_reason,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a2_referral_reason,Second application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,1481,1476
+BiBBS_Dental.flouride_varnish.a2_outcome,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a2_outcome,Second application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,1481,1476
+BiBBS_Dental.flouride_varnish.a3_school_code,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a3_school_code,Third application school code,text,,administration,1069,1069
+BiBBS_Dental.flouride_varnish.a3_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a3_date,Third application date,date,,administration,1070,1070
+BiBBS_Dental.flouride_varnish.a3_agem,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a3_agem,Third application age in months,integer,,age,1070,1070
+BiBBS_Dental.flouride_varnish.a3_referral_reason,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a3_referral_reason,Third application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,1070,1070
+BiBBS_Dental.flouride_varnish.a3_outcome,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a3_outcome,Third application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,1070,1070
+BiBBS_Dental.flouride_varnish.a4_school_code,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a4_school_code,Fourth application school code,text,,administration,734,734
+BiBBS_Dental.flouride_varnish.a4_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a4_date,Fourth application date,date,,administration,748,748
+BiBBS_Dental.flouride_varnish.a4_agem,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a4_agem,Fourth application age in months,integer,,age,748,748
+BiBBS_Dental.flouride_varnish.a4_referral_reason,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a4_referral_reason,Fourth application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,748,748
+BiBBS_Dental.flouride_varnish.a4_outcome,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a4_outcome,Fourth application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,748,748
+BiBBS_Dental.flouride_varnish.a5_school_code,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a5_school_code,Fifth application school code,text,,administration,2,2
+BiBBS_Dental.flouride_varnish.a5_date,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a5_date,Fifth application date,date,,administration,2,2
+BiBBS_Dental.flouride_varnish.a5_agem,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a5_agem,Fifth application age in months,integer,,age,2,2
+BiBBS_Dental.flouride_varnish.a5_referral_reason,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a5_referral_reason,Fifth application referral reason,categorical,"[0 None] [1 Caries] [2 Cavity] [3 Caries, Cavity]",oral_dental_health,2,2
+BiBBS_Dental.flouride_varnish.a5_outcome,BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,a5_outcome,Fifth application outcome,categorical,[0 No action] [1 Parent letter],oral_dental_health,2,2
+BiBBS_Dental.master_ga.BiBBSPersonID,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,BiBBSPersonID,BiBBSPerson Identifier,text,,administration,110,109
+BiBBS_Dental.master_ga.agey_at_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,agey_at_ga,Age calculated in years at time of general anaesthesia,integer,,age,110,109
+BiBBS_Dental.master_ga.agem_at_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,agem_at_ga,Age calculated in months at time of general anaesthesia,integer,,age,110,109
+BiBBS_Dental.master_ga.date_of_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,date_of_ga,Date of general anaesthesia,date,,administration,110,109
+BiBBS_Dental.master_ga.adult_paed,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,adult_paed,Was the patient an adult or child?,categorical,[1 Child] [2 Adult],administration,110,109
+BiBBS_Dental.master_ga.type_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,type_ga,Type of general anaesthesia used,categorical,[1 Extractions only GA] [2 Comprehensive care GA] [3 Extractions only for patients not suitable for type 1 GA],oral_dental_health,110,109
+BiBBS_Dental.master_ga.no_decid_xo,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,no_decid_xo,Number of deciduous teeth extracted,integer,,oral_dental_health,110,109
+BiBBS_Dental.master_ga.no_adult_xo,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,no_adult_xo,Number of adult teeth extracted,integer,,oral_dental_health,110,109

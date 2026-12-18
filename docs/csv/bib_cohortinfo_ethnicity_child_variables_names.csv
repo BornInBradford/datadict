@@ -1,0 +1,9 @@
+project,table,variable
+BiB_CohortInfo,ethnicity_child,BiBPersonID
+BiB_CohortInfo,ethnicity_child,participant_type
+BiB_CohortInfo,ethnicity_child,source
+BiB_CohortInfo,ethnicity_child,Age_Mths
+BiB_CohortInfo,ethnicity_child,Age_Yrs
+BiB_CohortInfo,ethnicity_child,Ethnicity_Detailed
+BiB_CohortInfo,ethnicity_child,Ethnicity_Broad
+BiB_CohortInfo,ethnicity_child,ethnicity_raw_text

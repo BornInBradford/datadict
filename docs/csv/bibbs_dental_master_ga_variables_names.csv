@@ -1,0 +1,9 @@
+project,table,variable
+BiBBS_Dental,master_ga,BiBBSPersonID
+BiBBS_Dental,master_ga,agey_at_ga
+BiBBS_Dental,master_ga,agem_at_ga
+BiBBS_Dental,master_ga,date_of_ga
+BiBBS_Dental,master_ga,adult_paed
+BiBBS_Dental,master_ga,type_ga
+BiBBS_Dental,master_ga,no_decid_xo
+BiBBS_Dental,master_ga,no_adult_xo

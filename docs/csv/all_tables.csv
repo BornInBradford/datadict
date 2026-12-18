@@ -1,16 +1,14 @@
 table_id,project_name,table_name,display_name,cohort_membership,entity_type,data_subjects,data_respondents,n_variables,n_rows,n_entities,last_updated
-BiB_CohortInfo.person_info,BiB_CohortInfo,person_info,BiB person-level information,bib,participant,,,12,29664,29664,2024-06-20 15:21:35
-BiB_CohortInfo.ethnicity,BiB_CohortInfo,ethnicity,Ethnicity information about BiB cohort participants,bib,participant,,,4,29668,29664,2024-05-14 09:12:25
-BiB_CohortInfo.related_pairs,BiB_CohortInfo,related_pairs,BiB participant related pairs,bib,participant,,,6,41602,29579,2024-05-14 09:12:27
-BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,Person information Child,bib,participant,,,7,13858,13858,2024-05-14 09:12:24
-BiB_CohortInfo.father_info,BiB_CohortInfo,father_info,Person information Father,bib,participant,,,8,3353,3353,2024-05-14 09:12:25
-BiB_CohortInfo.mother_info,BiB_CohortInfo,mother_info,Person information Mother,bib,participant,,,8,12453,12453,2024-05-14 09:12:26
-BiB_CohortInfo.id_linkage,BiB_CohortInfo,id_linkage,ID Linkage,bib,participant,,,4,13959,13776,2024-05-14 09:12:25
-BiB_CohortInfo.preg_info,BiB_CohortInfo,preg_info,Pregnancy information,bib,participant,,,10,13776,12453,2024-05-14 09:12:26
 BiB_CohortInfo.genotyping_info,BiB_CohortInfo,genotyping_info,BiB genotyping data linkage,bib,participant,,,10,21256,20710,2024-05-14 09:12:25
-BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiB exome sequencing data linkage,bib,participant,,,7,3265,3092,2024-05-14 09:12:25
+BiB_CohortInfo.exomeseq_info,BiB_CohortInfo,exomeseq_info,BiB exome sequencing data linkage,bib,participant,,,10,22414,22238,2026-09-30 13:25:15.172531
 BiB_CohortInfo.dnam_info,BiB_CohortInfo,dnam_info,BiB DNA methylation data linkage,bib,participant,,,6,1885,1883,2024-05-14 09:12:24
 BiB_CohortInfo.dnam_controls,BiB_CohortInfo,dnam_controls,BiB DNA methylation control sample IDs,bib,lab_id,,,1,25,1,2024-05-14 09:12:24
+BiB_CohortInfo.child_info,BiB_CohortInfo,child_info,BiB Child Information,bib,BiBChildID,,,12,13858,13675,2026-12-08 07:41:12.730204
+BiB_CohortInfo.participants,BiB_CohortInfo,participants,BiB Participant Information,bib,BiBPersonID,,,7,29664,29664,2026-12-08 07:41:14.020048
+BiB_CohortInfo.pregnancies,BiB_CohortInfo,pregnancies,BiB Pregnancy Information,bib,BiBMotherID,,,14,13776,13776,2026-12-08 07:41:14.917065
+BiB_CohortInfo.ethnicity_child,BiB_CohortInfo,ethnicity_child,BiB Child Ethnicity Information,bib,BiBPersonID,,,7,13858,13858,2026-12-08 12:15:10.150755
+BiB_CohortInfo.ethnicity_father,BiB_CohortInfo,ethnicity_father,BiB Father Ethnicity Information,bib,BiBPersonID,,,12,3353,3353,2026-12-08 12:14:29.809858
+BiB_CohortInfo.ethnicity_mother,BiB_CohortInfo,ethnicity_mother,BiB Mother Ethnicity Information,bib,BiBPersonID,,,12,12453,12453,2026-12-08 14:00:10.010559
 BiB_Baseline.base_m_survey,BiB_Baseline,base_m_survey,Mother baseline survey,bib,participant,,,342,11395,10519,2024-05-14 09:12:00
 BiB_Baseline.base_m2_foodfrequency,BiB_Baseline,base_m2_foodfrequency,Mother food frequency and knowledge survey questions phase 2,bib,participant,,,43,4494,4494,2024-05-14 09:12:04
 BiB_Baseline.base_m1_consumptionoffats,BiB_Baseline,base_m1_consumptionoffats,Mother consumption of fats survey questions phase 1,bib,participant,,,21,104,104,2024-05-14 09:12:03
@@ -186,19 +184,25 @@ BiB_StartingSchool.stschool_sdq,BiB_StartingSchool,stschool_sdq,Starting School 
 BiB_Dental.dsurvey_5yo,BiB_Dental,dsurvey_5yo,5yo Dental Survey,bib,participant,,,7,354,354,2024-05-14 09:12:27
 BiB_Dental.bib_dental_activity,BiB_Dental,bib_dental_activity,BiB dental activity,bib,participant,,,111,205762,23032,2024-09-11 12:03:50.419313
 BiB_Dental.dental_ga,BiB_Dental,dental_ga,Dental extractions under GA,bib,participant,,,48,1299,1253,2024-05-14 09:12:27
+BiB_Dental.master_ga,BiB_Dental,master_ga,BiB Dental extractions under GA - Ages 15-19 years,bib,participant,,,7,434,412,2026-12-08 13:28:35.244205
 BiB_Dental.plat_dental_activity,BiB_Dental,plat_dental_activity,PLATOON dental activity,bib,participant,,,110,3741,374,2024-09-09 12:20:37.556395
 BiB_Dental.plat_person,BiB_Dental,plat_person,PLATOON dental study participant data,bib,participant,,,17,13858,13858,2024-05-14 09:12:28
 BiB_Dental.plat_teeth,BiB_Dental,plat_teeth,PLATOON dental study tooth observations,bib,participant,,,53,346,332,2024-05-14 09:12:28
 BiB_Dental.plat_ortho,BiB_Dental,plat_ortho,PLATOON dental study orthodontic assessment,bib,participant,,,18,336,332,2024-05-14 09:12:27
 BiB_Dental.plat_survey,BiB_Dental,plat_survey,PLATOON dental study survey,bib,participant,,,24,332,332,2024-05-14 09:12:28
-BiB_Education_Record.edrecs_annual_context,BiB_Education_Record,edrecs_annual_context,Local Authority Education Record Contextual Data,bib,participant,,,16,115562,11717,2024-05-14 09:12:29
-BiB_Education_Record.edrecs_additional_school_info,BiB_Education_Record,edrecs_additional_school_info,Additional school level data,bib,school,,,29,517,517,2024-05-14 09:12:28
-BiB_Education_Record.edrecs_eyfsp_1,BiB_Education_Record,edrecs_eyfsp_1,Early Years Foundation Stage Profile Pre 2013,bib,participant,,,24,705,705,2024-05-14 09:12:30
-BiB_Education_Record.edrecs_eyfsp_2,BiB_Education_Record,edrecs_eyfsp_2,Early Years Foundation Stage Profile 2013 Plus,bib,participant,,,24,10598,10598,2024-05-14 09:12:30
-BiB_Education_Record.edrecs_y1_phonics,BiB_Education_Record,edrecs_y1_phonics,Year 1 Phonics Assessment,bib,participant,,,18,11081,11081,2024-05-14 09:12:31
-BiB_Education_Record.edrecs_ks1_1,BiB_Education_Record,edrecs_ks1_1,Key Stage 1 Assessment Pre 2016,bib,participant,,,12,3622,3622,2024-05-14 09:12:30
-BiB_Education_Record.edrecs_ks1_2,BiB_Education_Record,edrecs_ks1_2,Key Stage 1 Assessment 2016 Plus,bib,participant,,,11,7262,7262,2024-05-14 09:12:30
-BiB_Education_Record.edrecs_ks2,BiB_Education_Record,edrecs_ks2,Key Stage 2 Assessment 2018/19,bib,participant,,,16,3466,3466,2024-05-14 09:12:30
+BiB_Education_Record.contextual,BiB_Education_Record,contextual,Local Authority Education Record Contextual Data 2021-2026,bib,participant,,,19,54947,10501,2026-11-12 11:42:29.788269
+BiB_Education_Record.contextual_annual_historical,BiB_Education_Record,contextual_annual_historical,Local Authority Education Record Contextual Data 2011-2015,bib,participant,,,11,115562,11717,2026-11-13 08:18:48.476383
+BiB_Education_Record.attendance,BiB_Education_Record,attendance,Attendance records,bib,participant,,,11,704445,10460,2026-11-12 11:41:24.328754
+BiB_Education_Record.exclusion,BiB_Education_Record,exclusion,Exclusion records,bib,participant,,,12,14553,2498,2026-11-12 11:44:20.35334
+BiB_Education_Record.education_school_level_dfe_ofsted_2022,BiB_Education_Record,education_school_level_dfe_ofsted_2022,Additional School Level DfE and OFSTED Data 2022,bib,school,,,29,517,436,2026-11-12 11:44:22.095966
+BiB_Education_Record.education_school_level_dfe_2026,BiB_Education_Record,education_school_level_dfe_2026,Additional School Level DfE Data 2026,bib,school,,,16,210,210,2026-11-16 12:38:24.106073
+BiB_Education_Record.attainment_eyfsp_pre2013,BiB_Education_Record,attainment_eyfsp_pre2013,Early Years Foundation Stage Profile Pre 2013,bib,participant,,,21,705,705,2026-11-16 13:45:39.84585
+BiB_Education_Record.attainment_eyfsp_post2013,BiB_Education_Record,attainment_eyfsp_post2013,Early Years Foundation Stage Profile Post 2013,bib,participant,,,22,10598,10598,2026-11-16 13:45:45.233473
+BiB_Education_Record.attainment_phonics,BiB_Education_Record,attainment_phonics,Year 1 Phonics Assessment,bib,participant,,,13,11081,11081,2026-11-16 13:45:49.451523
+BiB_Education_Record.attainment_ks1_pre2016,BiB_Education_Record,attainment_ks1_pre2016,Key Stage 1 Assessment Pre 2016,bib,participant,,,9,3622,3622,2026-11-16 13:45:51.076984
+BiB_Education_Record.attainment_ks1_post2016,BiB_Education_Record,attainment_ks1_post2016,Key Stage 1 Assessment Post 2016,bib,participant,,,8,7262,7262,2026-11-16 13:45:53.338287
+BiB_Education_Record.attainment_ks2,BiB_Education_Record,attainment_ks2,Key Stage 2 Assessment,bib,participant,,,17,4953,4953,2026-11-12 11:37:29.823429
+BiB_Education_Record.attainment_ks4,BiB_Education_Record,attainment_ks4,Key Stage 4 Assessment,bib,participant,,,10,3097,3097,2026-11-12 11:37:32.167088
 BiB_PrimarySchoolYears.child_info,BiB_PrimarySchoolYears,child_info,Primary School Years child information,bib,participant,,,23,18149,18149,2024-05-14 09:14:09
 BiB_PrimarySchoolYears.sdq_data,BiB_PrimarySchoolYears,sdq_data,Primary School Years SDQ data,bib,participant,,,58,3502,3234,2024-05-14 09:14:40
 BiB_PrimarySchoolYears.sdq_data_bib,BiB_PrimarySchoolYears,sdq_data_bib,Primary School Years SDQ data BiB only,bib,participant,,,59,7040,7006,2024-07-19 16:28:20.400703
@@ -238,6 +242,9 @@ BiB_SDQs.GrowingUp_sdq,BiB_SDQs,GrowingUp_sdq,Strength and Difficulties question
 BiB_SDQs.MeDALL_sdq,BiB_SDQs,MeDALL_sdq,Strength and Difficulties questionnaire from the MeDALL survey,bib,participant,,,65,2590,2590,2024-05-14 09:15:36
 BiB_SDQs.PrimarySchoolYears_sdq,BiB_SDQs,PrimarySchoolYears_sdq,Strength and Difficulties questionnaire from the Primary School Years surve,bib,participant,,,58,3502,3234,2024-05-14 09:15:37
 BiB_SDQs.StartingSchool_sdq,BiB_SDQs,StartingSchool_sdq,Strength and Difficulties questionnaire from the Starting School survey,bib,participant,,,65,2340,2340,2024-05-14 09:15:37
+BiB_AgeOfWonder_2026.recruitment,BiB_AgeOfWonder_2026,recruitment,AoW recruitment denominator 2026 release,bib,participant,,,52,44983,25477,2026-10-27 14:37:02.941601
+BiB_AgeOfWonder_2026.survey_mod25_main,BiB_AgeOfWonder_2026,survey_mod25_main,AoW survey module 25 2026 release with main variables,bib,participant,,,739,30061,18797,2026-10-27 14:39:51.892139
+BiB_AgeOfWonder_2026.survey_mod25_derived,BiB_AgeOfWonder_2026,survey_mod25_derived,AoW survey module 25 2026 release with derived variables,bib,participant,,,64,30061,18797,2026-10-27 14:38:54.098818
 BiB_AgeOfWonder_2025.recruitment,BiB_AgeOfWonder_2025,recruitment,AoW recruitment denominator 2025 release,bib,participant,,,44,35568,22853,2026-03-04 16:55:43.931602
 BiB_AgeOfWonder_2025.survey_mod24_main,BiB_AgeOfWonder_2025,survey_mod24_main,AoW survey module 24 2025 release with main variables,bib,participant,,,729,23204,16549,2026-03-04 16:57:50.811771
 BiB_AgeOfWonder_2025.survey_mod24_derived,BiB_AgeOfWonder_2025,survey_mod24_derived,AoW survey module 24 2025 release with derived variables,bib,participant,,,64,23204,16549,2026-03-04 16:56:51.269213
@@ -277,12 +284,11 @@ BiB_LifeCycle.urban_ath_yearly_rep,BiB_LifeCycle,urban_ath_yearly_rep,Urban Expo
 BiB_LifeCycle.chemicals_ath_non_rep,BiB_LifeCycle,chemicals_ath_non_rep,Chemical Exposures Non-Repeated Variables - ATHLETE,bib,participant,,,1,13858,13858,2026-02-24 15:10:30.697817
 BiB_LifeCycle.chemicals_ath_trimester_rep,BiB_LifeCycle,chemicals_ath_trimester_rep,Chemical Exposures Trimester-Repeated Variables - ATHLETE,bib,participant,,,107,14072,13858,2026-02-24 15:13:53.693686
 BiB_LifeCycle.chemicals_ath_yearly_rep,BiB_LifeCycle,chemicals_ath_yearly_rep,Chemical Exposures Yearly-Repeated Variables - ATHLETE,bib,participant,,,107,14063,13858,2026-02-24 15:14:41.972868
-BiBBS_CohortInfo.recruitment,BiBBS_CohortInfo,recruitment,Pregnancy recruitment,bibbs,hospital patient,,,21,24918,20887,2024-05-14 09:15:46
-BiBBS_CohortInfo.pregnancy,BiBBS_CohortInfo,pregnancy,Recruited pregnancy information,bibbs,participant,,,15,2626,2425,2024-05-14 09:15:46
-BiBBS_CohortInfo.mother,BiBBS_CohortInfo,mother,Recruited mother information,bibbs,participant,,,10,2425,2425,2024-05-14 09:15:46
-BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,Child information,bibbs,participant,,,13,2510,2510,2024-05-14 09:15:46
-BiBBS_CohortInfo.partner,BiBBS_CohortInfo,partner,Partner information,bibbs,participant,,,9,264,264,2024-05-14 09:15:46
-BiBBS_Baseline.pregnancy_survey,BiBBS_Baseline,pregnancy_survey,Mother baseline pregnancy survey,bibbs,participant,,,328,2564,2378,2024-05-14 09:15:45
+BiBBS_CohortInfo.child,BiBBS_CohortInfo,child,BiBBS Child Information,bibbs,participant,,,12,5295,5236,2026-12-08 11:08:09.568939
+BiBBS_CohortInfo.crm_participants,BiBBS_CohortInfo,crm_participants,CRM participant information,bibbs,participant,,,55,5727,5668,2026-12-08 11:08:10.131498
+BiBBS_CohortInfo.participants,BiBBS_CohortInfo,participants,Participant information,bibbs,participant,,,6,10224,10224,2026-12-08 12:18:37.929127
+BiBBS_CohortInfo.pregnancies,BiBBS_CohortInfo,pregnancies,Recruited pregnancies information,bibbs,participant,,,13,5668,5668,2026-12-14 11:37:50.654213
+BiBBS_Baseline.baseline_survey,BiBBS_Baseline,baseline_survey,Mother baseline pregnancy survey,bibbs,participant,,,306,4169,4169,2026-12-08 12:20:20.670218
 BiBBS_Geographic.bibbs_geog_person,BiBBS_Geographic,bibbs_geog_person,BiBBS person level geographic information,bibbs,participant,,,15,83426,9432,2024-05-14 09:15:48
 BiBBS_Geographic.bibbs_geog_property,BiBBS_Geographic,bibbs_geog_property,BiBBS property level geographic information,bibbs,property,,,12,6611,6611,2024-05-14 09:15:49
 BiBBS_Geographic.bibbs_geog_lsoa,BiBBS_Geographic,bibbs_geog_lsoa,BiBBS LSOA level geographic information,bibbs,lsoa,,,10,719,719,2024-05-14 09:15:47
@@ -294,6 +300,15 @@ BiBBS_Geographic.bibbs_geog_public_transport_traffic,BiBBS_Geographic,bibbs_geog
 BiBBS_Geographic.bibbs_geog_sc_walkability_lu,BiBBS_Geographic,bibbs_geog_sc_walkability_lu,"BiBBS property level street centrality, walkability and land use data",bibbs,property,,,37,6531,6531,2024-07-29 09:15:04.8417
 BiBBS_Geographic.bibbs_geog_ndvi_longitudinal,BiBBS_Geographic,bibbs_geog_ndvi_longitudinal,BiBBS property level longitudinal NDVI data,bibbs,property,,,46,6531,6531,2024-07-17 11:39:49.836023
 BiBBS_Dental.bibbs_dental_activity,BiBBS_Dental,bibbs_dental_activity,BiBBS dental activity,bibbs,participant,,,111,31138,5470,2024-09-11 12:07:02.154903
+BiBBS_Dental.flouride_varnish,BiBBS_Dental,flouride_varnish,BiBBS Dental flouride varnish applications - Ages 15-19 years,bibbs,participant,,,36,2096,2025,2026-12-08 13:48:42.062807
+BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,BiBBS Dental extractions under GA - Ages 15-19 years,bibbs,participant,,,7,110,109,2026-12-08 13:47:53.961166
+BiBBS_Education_Record.contextual,BiBBS_Education_Record,contextual,Local Authority Education Record Contextual Data 2021-2026,bibbs,participant,,,19,12988,3055,2026-12-09 18:38:56.914701
+BiBBS_Education_Record.attendance,BiBBS_Education_Record,attendance,Attendance records,bibbs,participant,,,11,105020,2600,2026-12-09 18:38:11.129175
+BiBBS_Education_Record.exclusion,BiBBS_Education_Record,exclusion,Exclusion records,bibbs,participant,,,12,64,22,2026-11-12 12:37:18.313568
+BiBBS_Education_Record.education_school_level_dfe_ofsted_2022,BiBBS_Education_Record,education_school_level_dfe_ofsted_2022,Additional School Level DfE and OFSTED Data 2022,bibbs,school,,,29,517,436,2026-11-12 11:44:22.095966
+BiBBS_Education_Record.education_school_level_dfe_2026,BiBBS_Education_Record,education_school_level_dfe_2026,Additional School Level DfE Data 2026,bibbs,school,,,16,210,210,2026-11-16 12:38:24.106073
+BiBBS_Education_Record.attainment_eyfsp,BiBBS_Education_Record,attainment_eyfsp,Early Years Foundation Stage Profile,bibbs,participant,,,23,2256,2256,2026-12-09 18:37:06.613321
+BiBBS_Education_Record.attainment_phonics,BiBBS_Education_Record,attainment_phonics,Year 1 Phonics Assessment,bibbs,participant,,,19,1967,1967,2026-12-09 18:37:38.497026
 BiB4All_Geographic.bib4all_geog_person,BiB4All_Geographic,bib4all_geog_person,BiB4All person level geographic information,bib,participant,,,15,101646,15316,2024-05-14 09:15:44
 BiB4All_Geographic.bib4all_geog_property,BiB4All_Geographic,bib4all_geog_property,BiB4All property level geographic information,bib,property,,,12,11471,11471,2024-05-14 09:15:45
 BiB4All_Geographic.bib4all_geog_lsoa,BiB4All_Geographic,bib4all_geog_lsoa,BiB4All LSOA level geographic information,bib,lsoa,,,10,984,984,2024-05-14 09:15:43
@@ -305,6 +320,15 @@ BiB4All_Geographic.bib4all_geog_public_transport_traffic,BiB4All_Geographic,bib4
 BiB4All_Geographic.bib4all_geog_sc_walkability_lu,BiB4All_Geographic,bib4all_geog_sc_walkability_lu,"BiB4All property level street centrality, walkability and land use data",bib4all,property,,,37,11274,11274,2024-07-29 09:16:48.960369
 BiB4All_Geographic.bib4all_geog_ndvi_longitudinal,BiB4All_Geographic,bib4all_geog_ndvi_longitudinal,BiB4All property level longitudinal NDVI data,bib4all,property,,,46,11274,11274,2024-07-17 11:36:19.984755
 BiB4All_Dental.bib4all_dental_activity,BiB4All_Dental,bib4all_dental_activity,BiB4All dental activity,bib4all,participant,,,111,43081,8533,2024-09-11 12:07:06.404903
+BiB4All_Dental.flouride_varnish,BiB4All_Dental,flouride_varnish,BiB4All Dental flouride varnish applications - Ages 15-19 years,bib4all,participant,,,36,3734,3584,2026-12-08 13:46:32.005739
+BiB4All_Dental.master_ga,BiB4All_Dental,master_ga,BiB4All Dental extractions under GA - Ages 15-19 years,bib4all,participant,,,7,45,44,2026-12-08 13:30:56.209808
+BiB4All_Education_Record.contextual,BiB4All_Education_Record,contextual,Local Authority Education Record Contextual Data 2021-2026,bib4all,participant,,,19,9241,3644,2026-11-12 11:44:46.328606
+BiB4All_Education_Record.attendance,BiB4All_Education_Record,attendance,Attendance records,bib4all,participant,,,11,36218,2131,2026-11-12 11:44:40.041174
+BiB4All_Education_Record.exclusion,BiB4All_Education_Record,exclusion,Exclusion records,bib4all,participant,,,12,7,5,2026-11-12 11:44:46.812994
+BiB4All_Education_Record.education_school_level_dfe_ofsted_2022,BiB4All_Education_Record,education_school_level_dfe_ofsted_2022,Additional School Level DfE and OFSTED Data 2022,bib4all,school,,,29,517,436,2026-11-12 11:44:22.095966
+BiB4All_Education_Record.education_school_level_dfe_2026,BiB4All_Education_Record,education_school_level_dfe_2026,Additional School Level DfE Data 2026,bib4all,school,,,16,210,210,2026-11-16 12:38:24.106073
+BiB4All_Education_Record.attainment_eyfsp,BiB4All_Education_Record,attainment_eyfsp,Early Years Foundation Stage Profile,bib4all,participant,,,23,2101,2101,2026-11-12 11:44:24.615377
+BiB4All_Education_Record.attainment_phonics,BiB4All_Education_Record,attainment_phonics,Year 1 Phonics Assessment,bib4all,participant,,,19,358,358,2026-11-12 11:44:26.055027
 COVID19_Survey.adult_phase1,COVID19_Survey,adult_phase1,COVID19 Adult  Survey Phase 1,,participant,,,181,2144,2144,2024-05-14 09:15:52
 COVID19_Survey.adult_bib_phase2,COVID19_Survey,adult_bib_phase2,COVID19 Adult Survey Phase 2 (BiB),,participant,,,448,631,631,2024-05-14 09:15:50
 COVID19_Survey.adult_bibbs_phase2,COVID19_Survey,adult_bibbs_phase2,COVID19 Adult Survey Phase 2 (BiBBS),,participant,,,268,136,136,2024-05-14 09:15:50

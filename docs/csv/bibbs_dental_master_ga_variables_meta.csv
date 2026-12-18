@@ -1,0 +1,9 @@
+variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
+BiBBS_Dental.master_ga.BiBBSPersonID,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,BiBBSPersonID,BiBBSPerson Identifier,text,,administration,110,109
+BiBBS_Dental.master_ga.agey_at_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,agey_at_ga,Age calculated in years at time of general anaesthesia,integer,,age,110,109
+BiBBS_Dental.master_ga.agem_at_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,agem_at_ga,Age calculated in months at time of general anaesthesia,integer,,age,110,109
+BiBBS_Dental.master_ga.date_of_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,date_of_ga,Date of general anaesthesia,date,,administration,110,109
+BiBBS_Dental.master_ga.adult_paed,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,adult_paed,Was the patient an adult or child?,categorical,[1 Child] [2 Adult],administration,110,109
+BiBBS_Dental.master_ga.type_ga,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,type_ga,Type of general anaesthesia used,categorical,[1 Extractions only GA] [2 Comprehensive care GA] [3 Extractions only for patients not suitable for type 1 GA],oral_dental_health,110,109
+BiBBS_Dental.master_ga.no_decid_xo,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,no_decid_xo,Number of deciduous teeth extracted,integer,,oral_dental_health,110,109
+BiBBS_Dental.master_ga.no_adult_xo,BiBBS_Dental.master_ga,BiBBS_Dental,master_ga,no_adult_xo,Number of adult teeth extracted,integer,,oral_dental_health,110,109

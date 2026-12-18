@@ -168,6 +168,14 @@ BiB_Dental,dental_ga,dgaUL5
 BiB_Dental,dental_ga,dgaUL7
 BiB_Dental,dental_ga,dgaLL7
 BiB_Dental,dental_ga,dgaLR7
+BiB_Dental,master_ga,BiBPersonID
+BiB_Dental,master_ga,agey_at_ga
+BiB_Dental,master_ga,agem_at_ga
+BiB_Dental,master_ga,date_of_ga
+BiB_Dental,master_ga,adult_paed
+BiB_Dental,master_ga,type_ga
+BiB_Dental,master_ga,no_decid_xo
+BiB_Dental,master_ga,no_adult_xo
 BiB_Dental,plat_dental_activity,BiBPersonID
 BiB_Dental,plat_dental_activity,Gender
 BiB_Dental,plat_dental_activity,Ethnicity5_cat

@@ -1,0 +1,9 @@
+variable_id,table_id,project,table,variable,label,value_type,categories,topic,n_complete,n_entities_complete
+BiB_CohortInfo.participants.BiBPersonID,BiB_CohortInfo.participants,BiB_CohortInfo,participants,BiBPersonID,Unique participant identifier,text,,administration,29664,29664
+BiB_CohortInfo.participants.PersonID,BiB_CohortInfo.participants,BiB_CohortInfo,participants,PersonID,Legacy participant identifier,integer,,administration,29664,29664
+BiB_CohortInfo.participants.ParticipantType,BiB_CohortInfo.participants,BiB_CohortInfo,participants,ParticipantType,Role of participant in cohort family structure,text,,administration,29664,29664
+BiB_CohortInfo.participants.Sex,BiB_CohortInfo.participants,BiB_CohortInfo,participants,Sex,Participant sex,categorical,[0 Male] [1 Female],gender,29663,29663
+BiB_CohortInfo.participants.DateOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,DateOfBirth,Participant date of birth (restricted),date,,age,29664,29664
+BiB_CohortInfo.participants.YearOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,YearOfBirth,Participant year of birth,integer,,age,29664,29664
+BiB_CohortInfo.participants.MonthOfBirth,BiB_CohortInfo.participants,BiB_CohortInfo,participants,MonthOfBirth,Participant month of birth,integer,,age,29664,29664
+BiB_CohortInfo.participants.ParticipationStatus,BiB_CohortInfo.participants,BiB_CohortInfo,participants,ParticipationStatus,Participant participation status in the cohort,categorical,[0 Deceased/withdrawn] [1 Active],administration,29664,29664

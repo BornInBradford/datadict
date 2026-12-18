@@ -1,9 +1,12 @@
 project,table,variable
 BiB_CohortInfo,exomeseq_info,BiBPersonID
-BiB_CohortInfo,exomeseq_info,lab_id1
 BiB_CohortInfo,exomeseq_info,ParticipantType
 BiB_CohortInfo,exomeseq_info,Gender
-BiB_CohortInfo,exomeseq_info,lab_id2
-BiB_CohortInfo,exomeseq_info,exseq_phase
-BiB_CohortInfo,exomeseq_info,copies
-BiB_CohortInfo,exomeseq_info,passed_qc
+BiB_CohortInfo,exomeseq_info,LabID_GRCh37
+BiB_CohortInfo,exomeseq_info,Copies_GRCh37
+BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh37
+BiB_CohortInfo,exomeseq_info,LabID_GRCh38
+BiB_CohortInfo,exomeseq_info,Copies_GRCh38
+BiB_CohortInfo,exomeseq_info,Passed_QC_GRCh38
+BiB_CohortInfo,exomeseq_info,has_GRCh37
+BiB_CohortInfo,exomeseq_info,has_GRCh38

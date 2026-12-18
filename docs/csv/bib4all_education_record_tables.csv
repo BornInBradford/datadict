@@ -1,0 +1,8 @@
+table_id,project_name,table_name,display_name,cohort_membership,entity_type,data_subjects,data_respondents,n_variables,n_rows,n_entities,last_updated
+BiB4All_Education_Record.contextual,BiB4All_Education_Record,contextual,Local Authority Education Record Contextual Data 2021-2026,bib4all,participant,,,19,9241,3644,2026-11-12 11:44:46.328606
+BiB4All_Education_Record.attendance,BiB4All_Education_Record,attendance,Attendance records,bib4all,participant,,,11,36218,2131,2026-11-12 11:44:40.041174
+BiB4All_Education_Record.exclusion,BiB4All_Education_Record,exclusion,Exclusion records,bib4all,participant,,,12,7,5,2026-11-12 11:44:46.812994
+BiB4All_Education_Record.education_school_level_dfe_ofsted_2022,BiB4All_Education_Record,education_school_level_dfe_ofsted_2022,Additional School Level DfE and OFSTED Data 2022,bib4all,school,,,29,517,436,2026-11-12 11:44:22.095966
+BiB4All_Education_Record.education_school_level_dfe_2026,BiB4All_Education_Record,education_school_level_dfe_2026,Additional School Level DfE Data 2026,bib4all,school,,,16,210,210,2026-11-16 12:38:24.106073
+BiB4All_Education_Record.attainment_eyfsp,BiB4All_Education_Record,attainment_eyfsp,Early Years Foundation Stage Profile,bib4all,participant,,,23,2101,2101,2026-11-12 11:44:24.615377
+BiB4All_Education_Record.attainment_phonics,BiB4All_Education_Record,attainment_phonics,Year 1 Phonics Assessment,bib4all,participant,,,19,358,358,2026-11-12 11:44:26.055027
